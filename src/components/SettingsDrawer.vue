@@ -279,6 +279,22 @@ function openWeb(weburl: string) {
               <section class="settings-section">
                 <div class="settings-quality">
                   <p class="settings-label">Credits</p>
+                  <div class="settings-about modified-build-note">
+                    <h3 class="settings-app-name">Modified VR Build</h3>
+                    <p class="settings-app-desc">
+                      Published by Eden Li under the same LGPL-2.1 license as the original project.
+                      This experimental build adds WebXR / Apple Vision Pro support to Geekerwan RoomTour.
+                    </p>
+                    <p class="settings-app-desc">
+                      Tested on the M2 Apple Vision Pro: medium render quality can barely run; high
+                      render quality crashes and may trigger strange runtime bugs; low render quality
+                      has not been tested. The VR mode is usable but still needs tuning.
+                    </p>
+                    <p class="settings-app-desc">
+                      Geeks, especially people from Geekerwan, are welcome to contact me about testing,
+                      tuning, or taking this further.
+                    </p>
+                  </div>
                   <div class="quality-options credits-btns">
                     <button
                       class="quality-option icon-button"

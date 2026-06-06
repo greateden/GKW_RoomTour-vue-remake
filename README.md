@@ -209,6 +209,27 @@ Original Pig King sprites are kept in `public/images/sprite/zw/`; the runtime us
 
 ---
 
+## Modified VR Build Notes
+
+This modified build is published by Eden Li under the same LGPL-2.1 license as
+the original project. It adds experimental WebXR / Apple Vision Pro support on
+top of the original Geekerwan RoomTour codebase.
+
+Apple Vision Pro testing status:
+
+- Tested on the M2 Apple Vision Pro.
+- Medium render quality can run, but only barely. The experience is usable, not
+  yet polished.
+- High render quality crashes directly and can trigger strange runtime bugs.
+- Low render quality has not been tested.
+
+This VR mode still needs tuning. If time allows, I will keep improving the
+Apple Vision Pro performance and interaction details. Geeks, especially people
+from Geekerwan, are very welcome to contact me about testing, tuning, or taking
+this further.
+
+---
+
 ## License
 
 LGPL-2.1 license
