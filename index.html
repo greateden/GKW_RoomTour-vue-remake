@@ -1,0 +1,101 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="only light" />
+    <meta name="darkreader-lock" />
+    <meta name="theme-color" content="#050606" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="RoomTour" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
+    <meta
+      name="description"
+      content="A Gaussian splat walkthrough prototype with first-person movement, collision, and room transitions."
+    />
+    <title>Geekerwan RoomTour</title>
+    <style>
+      @font-face {
+        font-family: "MiSans";
+        src: url("./MiSans-Bold.woff2") format("woff2");
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+      }
+
+      .file-warning {
+        display: none;
+      }
+
+      body.file-mode {
+        margin: 0;
+        min-height: 100svh;
+        background: #050606;
+        color: #f4efe5;
+        font-family: "MiSans", sans-serif;
+      }
+
+      body.file-mode #app {
+        display: none;
+      }
+
+      body.file-mode .file-warning {
+        display: grid;
+        min-height: 100svh;
+        place-items: center;
+        padding: 28px;
+      }
+
+      .file-warning__panel {
+        max-width: 560px;
+        border: 1px solid rgba(244, 239, 229, 0.18);
+        border-radius: 8px;
+        background: rgba(15, 18, 17, 0.72);
+        padding: 24px;
+      }
+
+      .file-warning h1 {
+        margin: 0 0 12px;
+        font-size: 26px;
+      }
+
+      .file-warning p {
+        margin: 0 0 12px;
+        color: rgba(244, 239, 229, 0.76);
+        line-height: 1.55;
+      }
+
+      .file-warning code {
+        color: #78d6c6;
+      }
+    </style>
+    <script>
+      if (window.location.protocol === "file:") {
+        document.documentElement.classList.add("file-mode-pending");
+        window.addEventListener("DOMContentLoaded", () => {
+          document.body.classList.add("file-mode");
+        });
+      }
+    </script>
+  </head>
+  <body>
+    <div class="file-warning">
+      <div class="file-warning__panel">
+        <h1>请用本地服务器打开</h1>
+        <p>
+          这个网页需要通过 HTTP 加载模块、JSON 和 splat 资源。直接双击
+          <code>index.html</code> 会导致按钮和场景不工作。
+        </p>
+        <p>请双击项目里的 <code>Start Local Server.cmd</code>，或运行 <code>npm.cmd run dev</code> 后打开 Vite 给出的 localhost 地址。</p>
+      </div>
+    </div>
+
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

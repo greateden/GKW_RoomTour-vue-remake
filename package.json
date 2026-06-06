@@ -1,0 +1,33 @@
+{
+  "name": "gaussian-splat-walkthrough",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Self-hosted PlayCanvas Gaussian splat walkthrough game prototype.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "dev:https": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "preview:https": "vite preview --host 0.0.0.0",
+    "splat:help": "splat-transform --help",
+    "splat:convert:sog": "splat-transform -w",
+    "splat:convert": "powershell -ExecutionPolicy Bypass -File scripts/convert-splats.ps1",
+    "splat:licenses": "node scripts/check-licenses.mjs",
+    "validate:layout": "node scripts/validate-layout.mjs",
+    "unreal:export-layout": "powershell -ExecutionPolicy Bypass -File scripts/export-unreal-layout.ps1"
+  },
+  "dependencies": {
+    "playcanvas": "^2.18.2",
+    "vue": "^3.5.34"
+  },
+  "devDependencies": {
+    "@playcanvas/splat-transform": "^2.3.1",
+    "@playcanvas/supersplat-viewer": "^1.24.1",
+    "@vitejs/plugin-basic-ssl": "^2.3.0",
+    "@vitejs/plugin-vue": "^6.0.7",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.14",
+    "vue-tsc": "^3.3.2"
+  }
+}

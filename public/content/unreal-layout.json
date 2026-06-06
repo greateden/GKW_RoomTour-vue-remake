@@ -1,0 +1,5555 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "project": "D:/Work/3D Stuff/Insta 360/Unreal/GKW_Room_Tour_57_MLS/GKW_Room_Tour_57_MLS.uproject",
+    "exportedAt": "2026-05-25T11:44:02.640748+00:00",
+    "doorNaming": "WEB_Door_<targetRoomId>, WEB_Door_<targetRoomId>__<spawnName>, or WEB_Door_exit",
+    "doorTags": "Optional tags: targetRoom=<roomId>, spawn=<spawnName>, promptRadius=8, lookAngle=45, label=<text>",
+    "colliderNaming": "All blocking StaticMeshActor components, plus WEB_Collider_*, WEB_Block_*, or WEB_Collision_* actors",
+    "spawnNaming": "WEB_Spawn_Start for initial spawn, WEB_Spawn_from-<sourceRoomId> for room entries, or PlayerStart fallback"
+  },
+  "coordinateSystem": {
+    "unreal": "X forward, Y right, Z up, centimeters",
+    "playcanvas": "X right, Y up, Z backward, meters",
+    "conversion": "pc.x = ue.y / 100, pc.y = ue.z / 100, pc.z = -ue.x / 100"
+  },
+  "rooms": {
+    "public-area": {
+      "unrealMap": "/Game/RoomTour_PublicArea",
+      "spawn": {
+        "position": [
+          20.05823,
+          -0.48,
+          1.68206
+        ],
+        "yaw": -90.0,
+        "pitch": 0.0
+      },
+      "spawns": {
+        "start": {
+          "position": [
+            20.05823,
+            -0.48,
+            1.68206
+          ],
+          "yaw": -90.0,
+          "pitch": 0.0
+        },
+        "from-gkw-studio": {
+          "position": [
+            20.25851,
+            -0.48,
+            8.48839
+          ],
+          "yaw": -0.0,
+          "pitch": 0.0
+        },
+        "from-piao-office": {
+          "position": [
+            25.02084,
+            -0.48,
+            8.62415
+          ],
+          "yaw": 90.0,
+          "pitch": 0.0
+        },
+        "from-biba-anechoic-chamber": {
+          "position": [
+            25.62443,
+            -0.48,
+            -5.70649
+          ],
+          "yaw": 135.0,
+          "pitch": 0.0
+        },
+        "from-server-room": {
+          "position": [
+            2.9764,
+            -0.48,
+            -11.61854
+          ],
+          "yaw": -0.0,
+          "pitch": 0.0
+        },
+        "from-biba-studio": {
+          "position": [
+            3.50907,
+            -0.48,
+            8.48839
+          ],
+          "yaw": -0.0,
+          "pitch": 0.0
+        },
+        "from-biba-office": {
+          "position": [
+            -4.10206,
+            -0.48,
+            12.98204
+          ],
+          "yaw": -29.99987,
+          "pitch": 0.0
+        },
+        "from-yunfei-office": {
+          "position": [
+            -3.87278,
+            -0.48,
+            8.9887
+          ],
+          "yaw": -90.0,
+          "pitch": 0.0
+        },
+        "from-zhuwang-office": {
+          "position": [
+            -4.01509,
+            -0.48,
+            11.33626
+          ],
+          "yaw": -90.0,
+          "pitch": 0.0
+        }
+      },
+      "colliders": [
+        {
+          "id": "Cube101",
+          "sourceActor": "Cube101",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            19.18675,
+            -0.01,
+            0.53527
+          ],
+          "type": "box",
+          "size": [
+            0.1,
+            6.0,
+            0.85404
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube62",
+          "sourceActor": "Cube62",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -2.58534,
+            -1.21786,
+            10.0858
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            1.6986
+          ],
+          "yaw": 30.0
+        },
+        {
+          "id": "Cube45",
+          "sourceActor": "Cube45",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.09604,
+            -1.21786,
+            2.88578
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            1.6986
+          ],
+          "yaw": -60.0
+        },
+        {
+          "id": "Cube83",
+          "sourceActor": "Cube83",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            28.65551,
+            -1.10476,
+            -16.35195
+          ],
+          "type": "box",
+          "size": [
+            1.74686,
+            1.0,
+            1.0
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube88",
+          "sourceActor": "Cube88",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            23.77462,
+            -0.43462,
+            5.42666
+          ],
+          "type": "box",
+          "size": [
+            0.3,
+            2.3375,
+            0.3
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube4",
+          "sourceActor": "Cube4",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -8.8,
+            -0.0,
+            0.15326
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            6.0,
+            60.0
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube29",
+          "sourceActor": "Cube29",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -5.13925,
+            -1.06445,
+            2.63592
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            1.0,
+            2.25
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube37",
+          "sourceActor": "Cube37",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -4.94649,
+            -0.01,
+            0.01322
+          ],
+          "type": "box",
+          "size": [
+            0.1,
+            6.0,
+            3.22
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube",
+          "sourceActor": "Cube",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            8.78,
+            -2.01,
+            -4.39
+          ],
+          "type": "box",
+          "size": [
+            60.0,
+            1.0,
+            60.0
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube34",
+          "sourceActor": "Cube34",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -7.83262,
+            -1.06445,
+            4.96591
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            1.0,
+            0.75
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube86",
+          "sourceActor": "Cube86",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            24.10018,
+            -0.88772,
+            1.41174
+          ],
+          "type": "box",
+          "size": [
+            0.73261,
+            1.0,
+            4.98898
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube14",
+          "sourceActor": "Cube14",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            18.86513,
+            -0.01,
+            -5.3
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            6.0,
+            9.8875
+          ],
+          "yaw": 0.0
+        },
+        {
+          "id": "Cube11",
+          "sourceActor": "Cube11",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            10.77,
+            -0.01,
+            -0.09
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            6.0,
+            17.345
+          ],
+          "yaw": -90.0
+        },
+        {
+          "id": "Cube96",
+          "sourceActor": "Cube96",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            25.43035,
+            -0.43462,
+            -2.64729
+          ],
+          "type": "box",
+          "size": [
+            0.5,
+            2.3375,
+            0.5
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube73",
+          "sourceActor": "Cube73",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            9.61838,
+            -1.21786,
+            -15.05946
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            4.82936
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube69",
+          "sourceActor": "Cube69",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            0.48117,
+            -1.21786,
+            -15.07842
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            4.51999
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube89",
+          "sourceActor": "Cube89",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            24.95785,
+            -0.43462,
+            5.42666
+          ],
+          "type": "box",
+          "size": [
+            0.3,
+            2.3375,
+            0.3
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube100",
+          "sourceActor": "Cube100",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            2.24968,
+            -0.01,
+            0.48951
+          ],
+          "type": "box",
+          "size": [
+            0.1,
+            6.0,
+            0.85404
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube49",
+          "sourceActor": "Cube49",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.24741,
+            -1.21786,
+            -3.74654
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            2.25
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube80",
+          "sourceActor": "Cube80",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            24.77186,
+            -1.21786,
+            -16.1931
+          ],
+          "type": "box",
+          "size": [
+            3.86315,
+            1.0,
+            1.31529
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube76",
+          "sourceActor": "Cube76",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            18.61899,
+            -1.21786,
+            -15.05946
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            4.82936
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube19",
+          "sourceActor": "Cube19",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            27.30119,
+            -0.0,
+            7.75125
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            6.0,
+            3.0
+          ],
+          "yaw": -90.0
+        },
+        {
+          "id": "Cube41",
+          "sourceActor": "Cube41",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.29802,
+            -1.21786,
+            4.15834
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            2.25
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube22",
+          "sourceActor": "Cube22",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            27.55,
+            -0.0,
+            -5.59618
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            6.0,
+            3.75
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube94",
+          "sourceActor": "Cube94",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            24.43027,
+            -0.37372,
+            9.59244
+          ],
+          "type": "box",
+          "size": [
+            3.7731,
+            2.29707,
+            1.0
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube81",
+          "sourceActor": "Cube81",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            28.39455,
+            -0.01,
+            -17.24333
+          ],
+          "type": "box",
+          "size": [
+            0.9,
+            6.0,
+            0.9
+          ],
+          "yaw": -90.0
+        },
+        {
+          "id": "Cube93",
+          "sourceActor": "Cube93",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            19.22265,
+            0.05142,
+            6.17972
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            3.2191,
+            2.53989
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube47",
+          "sourceActor": "Cube47",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.50588,
+            -1.21786,
+            -5.0219
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            1.6986
+          ],
+          "yaw": 60.0
+        },
+        {
+          "id": "Cube48",
+          "sourceActor": "Cube48",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.04543,
+            -1.21786,
+            -5.01911
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            1.6986
+          ],
+          "yaw": -60.0
+        },
+        {
+          "id": "Cube16",
+          "sourceActor": "Cube16",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            7.12,
+            -0.01,
+            -7.30161
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            6.0,
+            9.8875
+          ],
+          "yaw": -90.0
+        },
+        {
+          "id": "Cube56",
+          "sourceActor": "Cube56",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -2.30907,
+            -1.21786,
+            -7.2144
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            2.25
+          ],
+          "yaw": -180.0
+        },
+        {
+          "id": "Cube6",
+          "sourceActor": "Cube6",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -2.22,
+            -0.01,
+            14.43
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            6.0,
+            2.75
+          ],
+          "yaw": -90.0
+        },
+        {
+          "id": "Cube66",
+          "sourceActor": "Cube66",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            1.22851,
+            -1.21786,
+            12.75797
+          ],
+          "type": "box",
+          "size": [
+            1.98466,
+            1.0,
+            1.87786
+          ],
+          "yaw": 150.0
+        },
+        {
+          "id": "Cube39",
+          "sourceActor": "Cube39",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            2.09031,
+            -0.65908,
+            6.06376
+          ],
+          "type": "box",
+          "size": [
+            0.7,
+            2.8377,
+            2.93336
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube2",
+          "sourceActor": "Cube2",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -5.42,
+            -0.01,
+            -10.67
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            6.0,
+            16.0
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube67",
+          "sourceActor": "Cube67",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -1.81198,
+            -1.06445,
+            -12.69117
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.44901,
+            0.52457
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube54",
+          "sourceActor": "Cube54",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -1.93156,
+            -1.21957,
+            -5.87031
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            1.6986
+          ],
+          "yaw": -120.0
+        },
+        {
+          "id": "Cube79",
+          "sourceActor": "Cube79",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            21.26573,
+            -0.01,
+            -17.81427
+          ],
+          "type": "box",
+          "size": [
+            0.18,
+            6.0,
+            6.5475
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube36",
+          "sourceActor": "Cube36",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -5.28232,
+            -1.06445,
+            -0.39782
+          ],
+          "type": "box",
+          "size": [
+            0.5898,
+            1.0,
+            2.0
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube103",
+          "sourceActor": "Cube103",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            8.12356,
+            -0.01,
+            -10.76794
+          ],
+          "type": "box",
+          "size": [
+            4.95681,
+            6.0,
+            0.02754
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube17",
+          "sourceActor": "Cube17",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            26.33,
+            -0.0,
+            1.61
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            6.0,
+            13.2525
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube63",
+          "sourceActor": "Cube63",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -1.27186,
+            -1.21786,
+            10.40723
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            2.25
+          ],
+          "yaw": -90.0
+        },
+        {
+          "id": "Cube85",
+          "sourceActor": "Cube85",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            29.31725,
+            -0.99309,
+            -17.18165
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            2.23755,
+            1.0
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube70",
+          "sourceActor": "Cube70",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            2.3221,
+            -0.01,
+            -15.77915
+          ],
+          "type": "box",
+          "size": [
+            0.18,
+            6.0,
+            7.07116
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube77",
+          "sourceActor": "Cube77",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            19.0808,
+            -0.01,
+            -17.24333
+          ],
+          "type": "box",
+          "size": [
+            0.9,
+            6.0,
+            0.9
+          ],
+          "yaw": -90.0
+        },
+        {
+          "id": "Cube15",
+          "sourceActor": "Cube15",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            9.9991,
+            -0.01,
+            -5.3
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            6.0,
+            9.8875
+          ],
+          "yaw": 0.0
+        },
+        {
+          "id": "Cube5",
+          "sourceActor": "Cube5",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -2.47248,
+            -0.01,
+            -18.47737
+          ],
+          "type": "box",
+          "size": [
+            1.4638,
+            6.0,
+            6.70018
+          ],
+          "yaw": -90.0
+        },
+        {
+          "id": "Cube30",
+          "sourceActor": "Cube30",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -6.94462,
+            -1.06445,
+            1.59316
+          ],
+          "type": "box",
+          "size": [
+            3.0,
+            1.0,
+            0.75
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube55",
+          "sourceActor": "Cube55",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -2.51105,
+            -1.21786,
+            -5.94183
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            1.6986
+          ],
+          "yaw": 120.0
+        },
+        {
+          "id": "Cube9",
+          "sourceActor": "Cube9",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -6.65647,
+            -0.01,
+            10.1494
+          ],
+          "type": "box",
+          "size": [
+            4.1,
+            6.0,
+            10.0
+          ],
+          "yaw": -180.0
+        },
+        {
+          "id": "Cube102",
+          "sourceActor": "Cube102",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            19.18675,
+            -0.01,
+            2.82254
+          ],
+          "type": "box",
+          "size": [
+            0.1,
+            6.0,
+            0.85404
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube87",
+          "sourceActor": "Cube87",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            24.52418,
+            -1.35523,
+            4.25911
+          ],
+          "type": "box",
+          "size": [
+            1.90146,
+            1.0,
+            0.76233
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube72",
+          "sourceActor": "Cube72",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            6.74368,
+            -1.21786,
+            -15.05946
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            4.82936
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube84",
+          "sourceActor": "Cube84",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            27.60187,
+            -0.50203,
+            -16.14925
+          ],
+          "type": "box",
+          "size": [
+            0.29329,
+            2.16013,
+            2.09579
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube53",
+          "sourceActor": "Cube53",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -2.30491,
+            -1.21786,
+            -1.08441
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            1.6986
+          ],
+          "yaw": -180.0
+        },
+        {
+          "id": "Cube44",
+          "sourceActor": "Cube44",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.55649,
+            -1.21786,
+            2.88298
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            1.6986
+          ],
+          "yaw": 60.0
+        },
+        {
+          "id": "Cube26",
+          "sourceActor": "Cube26",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -6.94,
+            -0.01,
+            -3.07375
+          ],
+          "type": "box",
+          "size": [
+            4.0,
+            6.0,
+            1.0
+          ],
+          "yaw": -180.0
+        },
+        {
+          "id": "Cube61",
+          "sourceActor": "Cube61",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -2.67436,
+            -1.21786,
+            10.63228
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            1.6986
+          ],
+          "yaw": 150.0
+        },
+        {
+          "id": "Cube18",
+          "sourceActor": "Cube18",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            26.97494,
+            -0.0,
+            8.86835
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            6.0,
+            3.0
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube20",
+          "sourceActor": "Cube20",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            27.71057,
+            -0.0,
+            -4.51919
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            6.0,
+            3.75
+          ],
+          "yaw": -90.0
+        },
+        {
+          "id": "Cube104",
+          "sourceActor": "Cube104",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            7.05096,
+            -1.20817,
+            -9.53445
+          ],
+          "type": "box",
+          "size": [
+            1.80667,
+            1.0,
+            0.72705
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube57",
+          "sourceActor": "Cube57",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -1.35366,
+            -1.21786,
+            -8.98039
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            2.25
+          ],
+          "yaw": 120.0
+        },
+        {
+          "id": "Cube82",
+          "sourceActor": "Cube82",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            26.78424,
+            -0.27543,
+            -13.91838
+          ],
+          "type": "box",
+          "size": [
+            0.33206,
+            1.0,
+            0.7125
+          ],
+          "yaw": -30.0
+        },
+        {
+          "id": "Cube35",
+          "sourceActor": "Cube35",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -6.77203,
+            -1.06445,
+            0.86531
+          ],
+          "type": "box",
+          "size": [
+            3.5,
+            1.0,
+            0.75
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube90",
+          "sourceActor": "Cube90",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            24.95785,
+            -0.43462,
+            7.83301
+          ],
+          "type": "box",
+          "size": [
+            0.3,
+            2.3375,
+            0.3
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube42",
+          "sourceActor": "Cube42",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -2.35551,
+            -1.21786,
+            6.82048
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            1.6986
+          ],
+          "yaw": -180.0
+        },
+        {
+          "id": "Cube40",
+          "sourceActor": "Cube40",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -1.25344,
+            -1.21786,
+            5.92433
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            2.25
+          ],
+          "yaw": -60.0
+        },
+        {
+          "id": "Cube74",
+          "sourceActor": "Cube74",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            12.73839,
+            -1.21786,
+            -15.05946
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            4.82936
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube33",
+          "sourceActor": "Cube33",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -7.08671,
+            -1.06445,
+            4.48489
+          ],
+          "type": "box",
+          "size": [
+            0.5,
+            1.0,
+            1.0
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube46",
+          "sourceActor": "Cube46",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.08982,
+            -1.21786,
+            5.52411
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            1.6986
+          ],
+          "yaw": -120.0
+        },
+        {
+          "id": "Cube75",
+          "sourceActor": "Cube75",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            15.65505,
+            -1.21786,
+            -15.05946
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            4.82936
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube97",
+          "sourceActor": "Cube97",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            19.52428,
+            -0.57392,
+            -4.04921
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            2.22483,
+            2.0795
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube38",
+          "sourceActor": "Cube38",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -7.41337,
+            -1.06445,
+            -2.29207
+          ],
+          "type": "box",
+          "size": [
+            2.0,
+            1.0,
+            0.75
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube58",
+          "sourceActor": "Cube58",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -2.51727,
+            -1.21786,
+            -8.58017
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            1.6986
+          ],
+          "yaw": 60.0
+        },
+        {
+          "id": "Cube52",
+          "sourceActor": "Cube52",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -2.55588,
+            -1.21786,
+            -1.49486
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            1.6986
+          ],
+          "yaw": 60.0
+        },
+        {
+          "id": "Cube59",
+          "sourceActor": "Cube59",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.00577,
+            -1.21786,
+            -9.42592
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            1.6986
+          ],
+          "yaw": -120.0
+        },
+        {
+          "id": "Cube60",
+          "sourceActor": "Cube60",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.31048,
+            -1.21786,
+            -9.85535
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            1.6986
+          ],
+          "yaw": 0.0
+        },
+        {
+          "id": "Cube12",
+          "sourceActor": "Cube12",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            3.27195,
+            -0.01,
+            -5.62
+          ],
+          "type": "box",
+          "size": [
+            2.51029,
+            6.0,
+            10.3425
+          ],
+          "yaw": -180.0
+        },
+        {
+          "id": "Cube99",
+          "sourceActor": "Cube99",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            2.24968,
+            -0.01,
+            2.68955
+          ],
+          "type": "box",
+          "size": [
+            0.1,
+            6.0,
+            0.85404
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube24",
+          "sourceActor": "Cube24",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            26.27,
+            -0.0,
+            -13.0235
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            6.0,
+            10.21
+          ],
+          "yaw": -90.0
+        },
+        {
+          "id": "Cube7",
+          "sourceActor": "Cube7",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -1.24,
+            -0.01,
+            14.63
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            6.0,
+            8.0
+          ],
+          "yaw": -90.0
+        },
+        {
+          "id": "Cube91",
+          "sourceActor": "Cube91",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            23.78915,
+            -0.43462,
+            7.77238
+          ],
+          "type": "box",
+          "size": [
+            0.3,
+            2.3375,
+            0.3
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube98",
+          "sourceActor": "Cube98",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            3.45648,
+            -0.53503,
+            0.18418
+          ],
+          "type": "box",
+          "size": [
+            2.23325,
+            1.88016,
+            1.0
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube10",
+          "sourceActor": "Cube10",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            10.77,
+            -0.01,
+            5.28
+          ],
+          "type": "box",
+          "size": [
+            4.805,
+            6.0,
+            17.345
+          ],
+          "yaw": -90.0
+        },
+        {
+          "id": "Cube31",
+          "sourceActor": "Cube31",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -7.97356,
+            -1.06445,
+            3.1439
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            1.0,
+            0.25
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube21",
+          "sourceActor": "Cube21",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            24.4006,
+            -0.0,
+            -6.88704
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            6.0,
+            6.5
+          ],
+          "yaw": -90.0
+        },
+        {
+          "id": "Cube68",
+          "sourceActor": "Cube68",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            0.52496,
+            -1.06445,
+            -12.69117
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.44901,
+            0.52457
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube106",
+          "sourceActor": "Cube106",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            14.7831,
+            -0.07601,
+            9.3875
+          ],
+          "type": "box",
+          "size": [
+            2.92199,
+            0.86347,
+            0.2647
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube50",
+          "sourceActor": "Cube50",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -1.20283,
+            -1.21786,
+            -1.98056
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            2.25
+          ],
+          "yaw": -60.0
+        },
+        {
+          "id": "Cube27",
+          "sourceActor": "Cube27",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -6.94,
+            -0.01,
+            1.29781
+          ],
+          "type": "box",
+          "size": [
+            4.0,
+            6.0,
+            0.7225
+          ],
+          "yaw": -180.0
+        },
+        {
+          "id": "Cube95",
+          "sourceActor": "Cube95",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            24.44079,
+            -0.43462,
+            -3.71458
+          ],
+          "type": "box",
+          "size": [
+            0.5,
+            2.3375,
+            0.5
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube25",
+          "sourceActor": "Cube25",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            29.95215,
+            -0.0,
+            -16.38331
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            6.0,
+            6.0
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube13",
+          "sourceActor": "Cube13",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            14.42141,
+            -0.01,
+            -10.23986
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            6.0,
+            9.8875
+          ],
+          "yaw": 90.0
+        },
+        {
+          "id": "Cube78",
+          "sourceActor": "Cube78",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            10.81122,
+            -0.01,
+            -17.32198
+          ],
+          "type": "box",
+          "size": [
+            0.9,
+            6.0,
+            0.9
+          ],
+          "yaw": -90.0
+        },
+        {
+          "id": "Cube64",
+          "sourceActor": "Cube64",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            0.078,
+            -1.21786,
+            11.29257
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            2.52158
+          ],
+          "yaw": -150.0
+        },
+        {
+          "id": "Cube8",
+          "sourceActor": "Cube8",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            14.98,
+            -0.01,
+            12.33
+          ],
+          "type": "box",
+          "size": [
+            5.885,
+            6.0,
+            26.0
+          ],
+          "yaw": -90.0
+        },
+        {
+          "id": "Cube65",
+          "sourceActor": "Cube65",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.08974,
+            -1.21786,
+            10.20251
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            1.6986
+          ],
+          "yaw": -30.0
+        },
+        {
+          "id": "Cube51",
+          "sourceActor": "Cube51",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.03921,
+            -1.21786,
+            -2.38077
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            1.6986
+          ],
+          "yaw": -120.0
+        },
+        {
+          "id": "Cube105",
+          "sourceActor": "Cube105",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            8.10294,
+            -0.07601,
+            9.3875
+          ],
+          "type": "box",
+          "size": [
+            4.73803,
+            0.86347,
+            0.2647
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube43",
+          "sourceActor": "Cube43",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -2.60649,
+            -1.21786,
+            6.41002
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            1.6986
+          ],
+          "yaw": 60.0
+        },
+        {
+          "id": "Cube32",
+          "sourceActor": "Cube32",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -6.74831,
+            -0.40983,
+            4.43569
+          ],
+          "type": "box",
+          "size": [
+            0.5,
+            2.25,
+            1.25
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube23",
+          "sourceActor": "Cube23",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            21.64774,
+            -0.0,
+            -9.98449
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            6.0,
+            6.845
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube71",
+          "sourceActor": "Cube71",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            3.79235,
+            -1.21786,
+            -15.05946
+          ],
+          "type": "box",
+          "size": [
+            1.38323,
+            1.0,
+            4.82936
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube28",
+          "sourceActor": "Cube28",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -4.85842,
+            -0.01,
+            2.41648
+          ],
+          "type": "box",
+          "size": [
+            0.7,
+            6.0,
+            3.22
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube3",
+          "sourceActor": "Cube3",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            8.88,
+            0.0,
+            -19.55
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            6.0,
+            60.0
+          ],
+          "yaw": -90.0
+        },
+        {
+          "id": "Cube92",
+          "sourceActor": "Cube92",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            24.44079,
+            -0.43462,
+            6.58104
+          ],
+          "type": "box",
+          "size": [
+            0.6,
+            2.3375,
+            0.6
+          ],
+          "yaw": -0.0
+        }
+      ],
+      "doors": [
+        {
+          "id": "to-biba-anechoic-chamber",
+          "sourceActor": "BiBaAnechoicChamber_HitBox / BiBaAnechoicChamber_Door",
+          "targetRoom": "biba-anechoic-chamber",
+          "spawn": "from-public-area",
+          "center": [
+            26.18583,
+            -0.37971,
+            -5.84433
+          ],
+          "promptCenter": [
+            26.20242,
+            -0.02971,
+            -6.33508
+          ],
+          "size": [
+            0.97665,
+            2.33271,
+            1.03988
+          ],
+          "forward": [
+            -0.0,
+            0.0,
+            1.0
+          ],
+          "promptRadius": 8.0,
+          "lookAngle": 45.0,
+          "label": "笔吧消音室"
+        },
+        {
+          "id": "to-biba-office",
+          "sourceActor": "BiBaOffice_HitBox / BiBaOffice_Door",
+          "targetRoom": "biba-office",
+          "spawn": "from-public-area",
+          "center": [
+            -4.08967,
+            -0.37971,
+            13.38548
+          ],
+          "promptCenter": [
+            -4.08967,
+            -0.02971,
+            13.88992
+          ],
+          "size": [
+            0.93954,
+            2.33271,
+            1.03988
+          ],
+          "forward": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "promptRadius": 8.0,
+          "lookAngle": 45.0,
+          "label": "笔吧办公室"
+        },
+        {
+          "id": "to-biba-studio",
+          "sourceActor": "BiBaStudio_HitBox / BiBaStudio_Door",
+          "targetRoom": "biba-studio",
+          "spawn": "from-public-area",
+          "center": [
+            3.50413,
+            -0.37971,
+            8.86266
+          ],
+          "promptCenter": [
+            3.50413,
+            -0.02971,
+            9.3671
+          ],
+          "size": [
+            1.68034,
+            2.33271,
+            1.03988
+          ],
+          "forward": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "promptRadius": 8.0,
+          "lookAngle": 45.0,
+          "label": "笔吧拍摄间"
+        },
+        {
+          "id": "to-gkw-studio",
+          "sourceActor": "GKWStudio_HitBox / GKWStudio_Door",
+          "targetRoom": "gkw-studio",
+          "spawn": "from-public-area",
+          "center": [
+            20.17401,
+            -0.37971,
+            8.86266
+          ],
+          "promptCenter": [
+            20.17401,
+            -0.02971,
+            9.3671
+          ],
+          "size": [
+            1.68034,
+            2.33271,
+            1.03988
+          ],
+          "forward": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "promptRadius": 8.0,
+          "lookAngle": 45.0,
+          "label": "极客湾拍摄间"
+        },
+        {
+          "id": "to-piao-office",
+          "sourceActor": "PiaoOffice_HitBox / PiaoOffice_Door",
+          "targetRoom": "piao-office",
+          "spawn": "from-public-area",
+          "center": [
+            25.45984,
+            -0.37971,
+            8.64403
+          ],
+          "promptCenter": [
+            25.95059,
+            -0.02971,
+            8.66062
+          ],
+          "size": [
+            1.03988,
+            2.33271,
+            0.97665
+          ],
+          "forward": [
+            -1.0,
+            0.0,
+            -0.0
+          ],
+          "promptRadius": 8.0,
+          "lookAngle": 45.0,
+          "label": "飘哥办公室"
+        },
+        {
+          "id": "to-server-room",
+          "sourceActor": "ServerRoom_HitBox / ServerRoom_Door",
+          "targetRoom": "server-room",
+          "spawn": "from-public-area",
+          "center": [
+            2.97765,
+            -0.37971,
+            -11.37323
+          ],
+          "promptCenter": [
+            2.99464,
+            -0.02971,
+            -10.86879
+          ],
+          "size": [
+            0.93954,
+            2.33271,
+            1.03988
+          ],
+          "forward": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "promptRadius": 8.0,
+          "lookAngle": 45.0,
+          "label": "机房"
+        },
+        {
+          "id": "to-yunfei-office",
+          "sourceActor": "YunfeiOffice_HitBox / YunfeiOffice_Door",
+          "targetRoom": "yunfei-office",
+          "spawn": "from-public-area",
+          "center": [
+            -4.00621,
+            -0.37971,
+            9.58508
+          ],
+          "promptCenter": [
+            -4.51065,
+            -0.02971,
+            9.58508
+          ],
+          "size": [
+            1.03988,
+            2.33271,
+            0.93954
+          ],
+          "forward": [
+            1.0,
+            0.0,
+            -0.0
+          ],
+          "promptRadius": 8.0,
+          "lookAngle": 45.0,
+          "label": "云飞办公室"
+        },
+        {
+          "id": "to-zhuwang-office",
+          "sourceActor": "ZhuwangOffice_HitBox / ZhuwangOffice_Door",
+          "targetRoom": "zhuwang-office",
+          "spawn": "from-public-area",
+          "center": [
+            -4.00621,
+            -0.37971,
+            10.80154
+          ],
+          "promptCenter": [
+            -4.51065,
+            -0.02971,
+            10.80154
+          ],
+          "size": [
+            1.03988,
+            2.33271,
+            0.93954
+          ],
+          "forward": [
+            1.0,
+            0.0,
+            -0.0
+          ],
+          "promptRadius": 8.0,
+          "lookAngle": 45.0,
+          "label": "猪王办公室"
+        }
+      ],
+      "splats": [
+        {
+          "sourceActor": "BP_Gaussian_Splating_PlubicArea_COS_gs",
+          "class": "/Game/MLSLabsRenderer/PlubicArea_COS_gs/BP_Gaussian_Splating_PlubicArea_COS_gs.BP_Gaussian_Splating_PlubicArea_COS_gs_C",
+          "ueTransform": {
+            "positionCm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": {
+              "pitch": 0.0,
+              "yaw": 0.0,
+              "roll": 0.0
+            },
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "position": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "bounds": {
+            "center": [
+              0.0,
+              0.0,
+              -0.0
+            ],
+            "size": [
+              2.0,
+              2.0,
+              2.0
+            ]
+          }
+        }
+      ]
+    },
+    "biba-anechoic-chamber": {
+      "unrealMap": "/Game/RoomTour_BiBaAnechoicChamber",
+      "spawn": {
+        "position": [
+          2.76681,
+          -0.00525,
+          0.80106
+        ],
+        "yaw": 75.00001,
+        "pitch": 0.0
+      },
+      "spawns": {
+        "from-public-area": {
+          "position": [
+            2.76681,
+            -0.00525,
+            0.80106
+          ],
+          "yaw": 75.00001,
+          "pitch": 0.0
+        }
+      },
+      "colliders": [
+        {
+          "id": "Cube",
+          "sourceActor": "Cube",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.10788,
+            -1.47,
+            0.30765
+          ],
+          "type": "box",
+          "size": [
+            10.0,
+            1.0,
+            10.0
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube2",
+          "sourceActor": "Cube2",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            0.49786,
+            -0.01,
+            1.92997
+          ],
+          "type": "box",
+          "size": [
+            7.44584,
+            6.0,
+            0.71901
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube19",
+          "sourceActor": "Cube19",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            0.13167,
+            -0.68287,
+            0.34506
+          ],
+          "type": "box",
+          "size": [
+            0.33877,
+            1.0,
+            0.33877
+          ],
+          "yaw": -15.0
+        },
+        {
+          "id": "Cube3",
+          "sourceActor": "Cube3",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            0.49786,
+            -0.01,
+            -2.60077
+          ],
+          "type": "box",
+          "size": [
+            7.44584,
+            6.0,
+            0.71901
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube4",
+          "sourceActor": "Cube4",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -3.30438,
+            -0.01,
+            -0.20542
+          ],
+          "type": "box",
+          "size": [
+            1.1488,
+            6.0,
+            4.33629
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube5",
+          "sourceActor": "Cube5",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            4.05231,
+            -0.01,
+            -0.20542
+          ],
+          "type": "box",
+          "size": [
+            1.1488,
+            6.0,
+            4.33629
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube20",
+          "sourceActor": "Cube20",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            1.40511,
+            -0.68287,
+            -0.10667
+          ],
+          "type": "box",
+          "size": [
+            0.33877,
+            1.0,
+            0.33877
+          ],
+          "yaw": -15.0
+        },
+        {
+          "id": "Cube6",
+          "sourceActor": "Cube6",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            0.03527,
+            -0.44899,
+            -0.33217
+          ],
+          "type": "box",
+          "size": [
+            1.47972,
+            1.09026,
+            0.63971
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube7",
+          "sourceActor": "Cube7",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -1.29773,
+            -0.44899,
+            0.12984
+          ],
+          "type": "box",
+          "size": [
+            1.47972,
+            1.09026,
+            0.62992
+          ],
+          "yaw": -0.0
+        }
+      ],
+      "doors": [
+        {
+          "id": "to-public-area",
+          "sourceActor": "BiBaAnechoicChamber_Exit_HitBox / BiBaAnechoicChamber_Exit_Door",
+          "targetRoom": "public-area",
+          "spawn": "from-biba-anechoic-chamber",
+          "center": [
+            2.78126,
+            0.16345,
+            0.98407
+          ],
+          "promptCenter": [
+            3.27201,
+            0.51345,
+            1.00066
+          ],
+          "size": [
+            1.03988,
+            2.33271,
+            0.97665
+          ],
+          "forward": [
+            -1.0,
+            0.0,
+            -0.0
+          ],
+          "promptRadius": 8.0,
+          "lookAngle": 45.0,
+          "label": "公共办公区"
+        }
+      ],
+      "splats": [
+        {
+          "sourceActor": "BP_Gaussian_Splating_BiBaAnechoicChamber_COS",
+          "class": "/Game/MLSLabsRenderer/BiBaAnechoicChamber_COS/BP_Gaussian_Splating_BiBaAnechoicChamber_COS.BP_Gaussian_Splating_BiBaAnechoicChamber_COS_C",
+          "ueTransform": {
+            "positionCm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": {
+              "pitch": 0.0,
+              "yaw": 0.0,
+              "roll": 0.0
+            },
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "position": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "bounds": {
+            "center": [
+              0.0,
+              0.0,
+              -0.0
+            ],
+            "size": [
+              2.0,
+              2.0,
+              2.0
+            ]
+          }
+        }
+      ]
+    },
+    "biba-office": {
+      "unrealMap": "/Game/RoomTour_BiBaOffice",
+      "spawn": {
+        "position": [
+          3.13434,
+          -0.3283,
+          1.01107
+        ],
+        "yaw": 45.0,
+        "pitch": 0.0
+      },
+      "spawns": {
+        "from-public-area": {
+          "position": [
+            3.13434,
+            -0.3283,
+            1.01107
+          ],
+          "yaw": 45.0,
+          "pitch": 0.0
+        }
+      },
+      "colliders": [
+        {
+          "id": "Cube",
+          "sourceActor": "Cube",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            0.44685,
+            -1.75644,
+            -1.2715
+          ],
+          "type": "box",
+          "size": [
+            10.0,
+            1.0,
+            10.0
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube2",
+          "sourceActor": "Cube2",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.40095,
+            -0.58644,
+            1.78085
+          ],
+          "type": "box",
+          "size": [
+            9.765,
+            6.0,
+            0.71901
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube3",
+          "sourceActor": "Cube3",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.40095,
+            -0.58644,
+            -2.9791
+          ],
+          "type": "box",
+          "size": [
+            9.765,
+            6.0,
+            0.71901
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube4",
+          "sourceActor": "Cube4",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            4.07453,
+            -0.58644,
+            -0.51375
+          ],
+          "type": "box",
+          "size": [
+            0.95536,
+            6.0,
+            4.71321
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube5",
+          "sourceActor": "Cube5",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -4.82245,
+            -0.58644,
+            -0.51375
+          ],
+          "type": "box",
+          "size": [
+            0.95537,
+            6.0,
+            4.71321
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube6",
+          "sourceActor": "Cube6",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            1.79366,
+            -0.6223,
+            -1.89196
+          ],
+          "type": "box",
+          "size": [
+            0.56038,
+            1.60957,
+            1.60196
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube7",
+          "sourceActor": "Cube7",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -2.78404,
+            -0.6223,
+            -1.89196
+          ],
+          "type": "box",
+          "size": [
+            0.56038,
+            1.60957,
+            1.60197
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube9",
+          "sourceActor": "Cube9",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.6404,
+            -0.6223,
+            -1.89196
+          ],
+          "type": "box",
+          "size": [
+            0.56038,
+            1.60957,
+            1.60197
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube10",
+          "sourceActor": "Cube10",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            1.82171,
+            -0.6223,
+            -2.23654
+          ],
+          "type": "box",
+          "size": [
+            3.32244,
+            1.60957,
+            0.47047
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube11",
+          "sourceActor": "Cube11",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -1.21659,
+            -0.6223,
+            -2.23654
+          ],
+          "type": "box",
+          "size": [
+            1.08139,
+            1.60957,
+            0.47047
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube12",
+          "sourceActor": "Cube12",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -3.55435,
+            -0.6223,
+            -2.23654
+          ],
+          "type": "box",
+          "size": [
+            1.61017,
+            1.60957,
+            0.47047
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube13",
+          "sourceActor": "Cube13",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            0.3916,
+            -0.6223,
+            1.0281
+          ],
+          "type": "box",
+          "size": [
+            3.32198,
+            1.60957,
+            0.47047
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube14",
+          "sourceActor": "Cube14",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -3.40391,
+            -0.6223,
+            1.0281
+          ],
+          "type": "box",
+          "size": [
+            2.07208,
+            1.60957,
+            0.47047
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube8",
+          "sourceActor": "Cube8",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            0.97366,
+            -0.6223,
+            0.67159
+          ],
+          "type": "box",
+          "size": [
+            0.56038,
+            1.60957,
+            1.60197
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube15",
+          "sourceActor": "Cube15",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -1.46503,
+            -0.6223,
+            0.67159
+          ],
+          "type": "box",
+          "size": [
+            0.56038,
+            1.60957,
+            1.60197
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube16",
+          "sourceActor": "Cube16",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -4.07974,
+            -0.6223,
+            0.67159
+          ],
+          "type": "box",
+          "size": [
+            0.56038,
+            1.60957,
+            1.60197
+          ],
+          "yaw": -0.0
+        }
+      ],
+      "doors": [
+        {
+          "id": "to-public-area",
+          "sourceActor": "BiBaOffice_Exit_HitBox / BiBaOffice_Exit_Door",
+          "targetRoom": "public-area",
+          "spawn": "from-biba-office",
+          "center": [
+            2.92537,
+            -0.12038,
+            0.82292
+          ],
+          "promptCenter": [
+            2.92537,
+            0.22962,
+            1.32736
+          ],
+          "size": [
+            0.93954,
+            2.33271,
+            1.03988
+          ],
+          "forward": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "promptRadius": 8.0,
+          "lookAngle": 45.0,
+          "label": "公共办公区"
+        }
+      ],
+      "splats": [
+        {
+          "sourceActor": "BP_Gaussian_Splating_BiBaOffice_COS",
+          "class": "/Game/MLSLabsRenderer/BiBaOffice_COS/BP_Gaussian_Splating_BiBaOffice_COS.BP_Gaussian_Splating_BiBaOffice_COS_C",
+          "ueTransform": {
+            "positionCm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": {
+              "pitch": 0.0,
+              "yaw": 0.0,
+              "roll": 0.0
+            },
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "position": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "bounds": {
+            "center": [
+              0.0,
+              0.0,
+              -0.0
+            ],
+            "size": [
+              2.0,
+              2.0,
+              2.0
+            ]
+          }
+        }
+      ]
+    },
+    "biba-studio": {
+      "unrealMap": "/Game/RoomTour_BiBaStudio",
+      "spawn": {
+        "position": [
+          2.55763,
+          -0.38081,
+          -7.75436
+        ],
+        "yaw": 135.0,
+        "pitch": 0.0
+      },
+      "spawns": {
+        "from-public-area": {
+          "position": [
+            2.55763,
+            -0.38081,
+            -7.75436
+          ],
+          "yaw": 135.0,
+          "pitch": 0.0
+        }
+      },
+      "colliders": [
+        {
+          "id": "Cube",
+          "sourceActor": "Cube",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.93564,
+            -1.82621,
+            -1.84041
+          ],
+          "type": "box",
+          "size": [
+            10.75081,
+            1.0,
+            21.01515
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube2",
+          "sourceActor": "Cube2",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.60743,
+            -0.01,
+            8.09437
+          ],
+          "type": "box",
+          "size": [
+            8.00075,
+            6.0,
+            0.71901
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube3",
+          "sourceActor": "Cube3",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.1956,
+            -0.01,
+            -9.40733
+          ],
+          "type": "box",
+          "size": [
+            8.08391,
+            6.0,
+            0.71901
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube4",
+          "sourceActor": "Cube4",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            3.64817,
+            -0.01,
+            -0.32856
+          ],
+          "type": "box",
+          "size": [
+            1.00481,
+            6.0,
+            20.70743
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube5",
+          "sourceActor": "Cube5",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -3.3079,
+            -0.01,
+            5.49
+          ],
+          "type": "box",
+          "size": [
+            1.00481,
+            6.0,
+            12.91928
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube6",
+          "sourceActor": "Cube6",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -4.27399,
+            -0.01,
+            -6.71216
+          ],
+          "type": "box",
+          "size": [
+            1.00481,
+            6.0,
+            6.49208
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube7",
+          "sourceActor": "Cube7",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -6.55318,
+            -0.01,
+            -2.03356
+          ],
+          "type": "box",
+          "size": [
+            1.00481,
+            6.0,
+            4.08391
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube8",
+          "sourceActor": "Cube8",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -5.37637,
+            -0.01,
+            -3.97508
+          ],
+          "type": "box",
+          "size": [
+            2.53821,
+            6.0,
+            0.9837
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube9",
+          "sourceActor": "Cube9",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -4.97495,
+            -0.01,
+            -0.47004
+          ],
+          "type": "box",
+          "size": [
+            2.53821,
+            6.0,
+            0.9837
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube10",
+          "sourceActor": "Cube10",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -2.75693,
+            0.72609,
+            7.24471
+          ],
+          "type": "box",
+          "size": [
+            3.24432,
+            4.40293,
+            1.0
+          ],
+          "yaw": -45.0
+        },
+        {
+          "id": "Cube11",
+          "sourceActor": "Cube11",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -2.59694,
+            -0.83358,
+            -5.18407
+          ],
+          "type": "box",
+          "size": [
+            2.91763,
+            1.19932,
+            1.67172
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube12",
+          "sourceActor": "Cube12",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.28159,
+            -0.96,
+            -6.05211
+          ],
+          "type": "box",
+          "size": [
+            1.96419,
+            1.0,
+            0.88282
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube13",
+          "sourceActor": "Cube13",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -3.83717,
+            -1.05814,
+            -3.49734
+          ],
+          "type": "box",
+          "size": [
+            2.23733,
+            1.0,
+            2.28659
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube14",
+          "sourceActor": "Cube14",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -4.35256,
+            -0.55814,
+            -3.11364
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            0.53864,
+            1.50178
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cylinder",
+          "sourceActor": "Cylinder",
+          "sourceMesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+          "center": [
+            -0.18343,
+            -0.64141,
+            -4.5612
+          ],
+          "type": "cylinder",
+          "radius": 0.29285,
+          "height": 1.57191
+        },
+        {
+          "id": "Cylinder2",
+          "sourceActor": "Cylinder2",
+          "sourceMesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+          "center": [
+            0.89946,
+            -0.32299,
+            -5.43003
+          ],
+          "type": "cylinder",
+          "radius": 0.29285,
+          "height": 2.93363
+        },
+        {
+          "id": "Cylinder3",
+          "sourceActor": "Cylinder3",
+          "sourceMesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+          "center": [
+            1.43182,
+            -0.32299,
+            -7.88598
+          ],
+          "type": "cylinder",
+          "radius": 0.29285,
+          "height": 2.93363
+        },
+        {
+          "id": "Cylinder4",
+          "sourceActor": "Cylinder4",
+          "sourceMesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+          "center": [
+            -1.84168,
+            -0.32299,
+            -6.162
+          ],
+          "type": "cylinder",
+          "radius": 0.29285,
+          "height": 2.93363
+        },
+        {
+          "id": "Cylinder5",
+          "sourceActor": "Cylinder5",
+          "sourceMesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+          "center": [
+            -2.86581,
+            -0.32299,
+            -6.74181
+          ],
+          "type": "cylinder",
+          "radius": 0.29285,
+          "height": 2.93363
+        },
+        {
+          "id": "Cube15",
+          "sourceActor": "Cube15",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.30193,
+            -0.96068,
+            -0.3932
+          ],
+          "type": "box",
+          "size": [
+            1.92165,
+            1.0,
+            0.84939
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cylinder6",
+          "sourceActor": "Cylinder6",
+          "sourceMesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+          "center": [
+            -0.16198,
+            -0.64141,
+            -1.04551
+          ],
+          "type": "cylinder",
+          "radius": 0.29285,
+          "height": 1.57191
+        },
+        {
+          "id": "Cube16",
+          "sourceActor": "Cube16",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            2.92883,
+            -0.82654,
+            -5.78679
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            1.34952,
+            2.16252
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube17",
+          "sourceActor": "Cube17",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            3.13301,
+            -0.31331,
+            -0.21976
+          ],
+          "type": "box",
+          "size": [
+            0.56315,
+            2.11025,
+            1.0228
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube18",
+          "sourceActor": "Cube18",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            3.13301,
+            -0.69406,
+            2.12415
+          ],
+          "type": "box",
+          "size": [
+            0.33976,
+            2.11025,
+            0.8168
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube19",
+          "sourceActor": "Cube19",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            3.13301,
+            -0.31331,
+            4.63128
+          ],
+          "type": "box",
+          "size": [
+            0.56315,
+            2.11025,
+            2.74528
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube20",
+          "sourceActor": "Cube20",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            3.13301,
+            -0.69406,
+            0.94636
+          ],
+          "type": "box",
+          "size": [
+            0.33976,
+            1.49907,
+            1.39793
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube21",
+          "sourceActor": "Cube21",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            3.13301,
+            -0.69406,
+            2.90535
+          ],
+          "type": "box",
+          "size": [
+            0.33976,
+            1.49907,
+            1.39793
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube22",
+          "sourceActor": "Cube22",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            3.10309,
+            -0.9515,
+            6.15978
+          ],
+          "type": "box",
+          "size": [
+            0.33976,
+            1.49907,
+            1.39793
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube23",
+          "sourceActor": "Cube23",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            3.12116,
+            -1.13092,
+            -2.6784
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            1.34952,
+            3.21174
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube24",
+          "sourceActor": "Cube24",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.00993,
+            -0.85922,
+            2.802
+          ],
+          "type": "box",
+          "size": [
+            1.23323,
+            1.37947,
+            0.83042
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube25",
+          "sourceActor": "Cube25",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.36536,
+            -0.9747,
+            6.00392
+          ],
+          "type": "box",
+          "size": [
+            1.28025,
+            1.0,
+            1.28025
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cylinder7",
+          "sourceActor": "Cylinder7",
+          "sourceMesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+          "center": [
+            1.84476,
+            -0.32299,
+            4.97059
+          ],
+          "type": "cylinder",
+          "radius": 0.12215,
+          "height": 2.93363
+        },
+        {
+          "id": "Cylinder8",
+          "sourceActor": "Cylinder8",
+          "sourceMesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+          "center": [
+            -1.00638,
+            -0.32299,
+            4.30493
+          ],
+          "type": "cylinder",
+          "radius": 0.29285,
+          "height": 2.93363
+        },
+        {
+          "id": "Cube26",
+          "sourceActor": "Cube26",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.39158,
+            -0.75,
+            4.95735
+          ],
+          "type": "box",
+          "size": [
+            0.69761,
+            2.05992,
+            0.69761
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube27",
+          "sourceActor": "Cube27",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            0.36961,
+            0.01549,
+            5.51398
+          ],
+          "type": "box",
+          "size": [
+            1.60995,
+            0.70003,
+            0.16408
+          ],
+          "yaw": -38.24538
+        },
+        {
+          "id": "Cube28",
+          "sourceActor": "Cube28",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.28469,
+            -0.4423,
+            0.81827
+          ],
+          "type": "box",
+          "size": [
+            2.35787,
+            2.47977,
+            0.77688
+          ],
+          "yaw": -0.0
+        }
+      ],
+      "doors": [
+        {
+          "id": "to-public-area",
+          "sourceActor": "BiBaStudio_Exit_HitBox / BiBaStudio_Exit_Door",
+          "targetRoom": "public-area",
+          "spawn": "from-biba-studio",
+          "center": [
+            2.54478,
+            -0.37971,
+            -7.93269
+          ],
+          "promptCenter": [
+            3.04922,
+            -0.02971,
+            -7.93269
+          ],
+          "size": [
+            1.03988,
+            2.33271,
+            1.68034
+          ],
+          "forward": [
+            -1.0,
+            0.0,
+            -0.0
+          ],
+          "promptRadius": 8.0,
+          "lookAngle": 45.0,
+          "label": "公共办公区"
+        }
+      ],
+      "splats": [
+        {
+          "sourceActor": "BP_Gaussian_Splating_BiBaStudio_COS",
+          "class": "/Game/MLSLabsRenderer/BiBaStudio_COS/BP_Gaussian_Splating_BiBaStudio_COS.BP_Gaussian_Splating_BiBaStudio_COS_C",
+          "ueTransform": {
+            "positionCm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": {
+              "pitch": 0.0,
+              "yaw": 0.0,
+              "roll": 0.0
+            },
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "position": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "bounds": {
+            "center": [
+              0.0,
+              0.0,
+              -0.0
+            ],
+            "size": [
+              2.0,
+              2.0,
+              2.0
+            ]
+          }
+        }
+      ]
+    },
+    "gkw-lab": {
+      "unrealMap": "/Game/RoomTour_GKWLab",
+      "spawn": {
+        "position": [
+          1.06434,
+          -0.29386,
+          3.61107
+        ],
+        "yaw": 14.99999,
+        "pitch": 0.0
+      },
+      "spawns": {
+        "from-piao-office": {
+          "position": [
+            1.06434,
+            -0.29386,
+            3.61107
+          ],
+          "yaw": 14.99999,
+          "pitch": 0.0
+        }
+      },
+      "colliders": [
+        {
+          "id": "Cube",
+          "sourceActor": "Cube",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.10788,
+            -1.78,
+            0.30765
+          ],
+          "type": "box",
+          "size": [
+            10.0,
+            1.0,
+            10.0
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube2",
+          "sourceActor": "Cube2",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -2.61317,
+            -0.01,
+            -0.07333
+          ],
+          "type": "box",
+          "size": [
+            0.40379,
+            6.0,
+            9.00848
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube3",
+          "sourceActor": "Cube3",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            2.14092,
+            -0.01,
+            -0.01456
+          ],
+          "type": "box",
+          "size": [
+            0.40379,
+            6.0,
+            9.39344
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube4",
+          "sourceActor": "Cube4",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.26325,
+            -0.01,
+            -4.68275
+          ],
+          "type": "box",
+          "size": [
+            5.45846,
+            6.0,
+            0.56681
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube5",
+          "sourceActor": "Cube5",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -1.29211,
+            -0.01,
+            4.12199
+          ],
+          "type": "box",
+          "size": [
+            3.5744,
+            6.0,
+            0.56681
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube6",
+          "sourceActor": "Cube6",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            1.19988,
+            -0.01,
+            4.62551
+          ],
+          "type": "box",
+          "size": [
+            2.37218,
+            6.0,
+            0.56681
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube7",
+          "sourceActor": "Cube7",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            1.79931,
+            -0.80797,
+            2.92868
+          ],
+          "type": "box",
+          "size": [
+            0.6629,
+            1.0,
+            0.66874
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube8",
+          "sourceActor": "Cube8",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -1.50038,
+            -0.57926,
+            3.56531
+          ],
+          "type": "box",
+          "size": [
+            1.85509,
+            1.71648,
+            1.0
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube9",
+          "sourceActor": "Cube9",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.89051,
+            -0.36663,
+            1.12358
+          ],
+          "type": "box",
+          "size": [
+            3.34962,
+            2.11305,
+            0.8096
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube10",
+          "sourceActor": "Cube10",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -1.81655,
+            -0.36663,
+            -1.28026
+          ],
+          "type": "box",
+          "size": [
+            1.8866,
+            2.11305,
+            0.70772
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube11",
+          "sourceActor": "Cube11",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.17383,
+            -1.01115,
+            -1.28026
+          ],
+          "type": "box",
+          "size": [
+            1.72631,
+            1.38565,
+            0.70773
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube12",
+          "sourceActor": "Cube12",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -1.34562,
+            -0.58081,
+            -0.16385
+          ],
+          "type": "box",
+          "size": [
+            2.04808,
+            2.05257,
+            1.0
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube13",
+          "sourceActor": "Cube13",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.17383,
+            -1.01115,
+            -3.95152
+          ],
+          "type": "box",
+          "size": [
+            4.8318,
+            1.38565,
+            0.70773
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube14",
+          "sourceActor": "Cube14",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            0.44487,
+            -0.81312,
+            -1.8948
+          ],
+          "type": "box",
+          "size": [
+            0.45768,
+            1.23021,
+            0.45768
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube15",
+          "sourceActor": "Cube15",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -2.41128,
+            -0.55114,
+            -2.27795
+          ],
+          "type": "box",
+          "size": [
+            0.85076,
+            1.47791,
+            1.33512
+          ],
+          "yaw": -0.0
+        }
+      ],
+      "doors": [
+        {
+          "id": "to-piao-office",
+          "sourceActor": "GKWLab_Exit_HitBox / GKWLab_Exit_Door",
+          "targetRoom": "piao-office",
+          "spawn": "from-gkw-lab",
+          "center": [
+            1.2236,
+            -0.26194,
+            3.77266
+          ],
+          "promptCenter": [
+            1.20701,
+            0.08806,
+            4.26341
+          ],
+          "size": [
+            1.42184,
+            2.33271,
+            1.03988
+          ],
+          "forward": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "promptRadius": 8.0,
+          "lookAngle": 45.0,
+          "label": "飘哥办公室"
+        }
+      ],
+      "splats": [
+        {
+          "sourceActor": "BP_Gaussian_Splating_GKWLab_COS",
+          "class": "/Game/MLSLabsRenderer/GKWLab_COS/BP_Gaussian_Splating_GKWLab_COS.BP_Gaussian_Splating_GKWLab_COS_C",
+          "ueTransform": {
+            "positionCm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": {
+              "pitch": 0.0,
+              "yaw": 0.0,
+              "roll": 0.0
+            },
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "position": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "bounds": {
+            "center": [
+              0.0,
+              0.0,
+              -0.0
+            ],
+            "size": [
+              2.0,
+              2.0,
+              2.0
+            ]
+          }
+        }
+      ]
+    },
+    "gkw-studio": {
+      "unrealMap": "/Game/RoomTour_GKWStudio",
+      "spawn": {
+        "position": [
+          -3.74632,
+          -0.39725,
+          -3.44833
+        ],
+        "yaw": -135.0,
+        "pitch": 0.0
+      },
+      "spawns": {
+        "from-public-area": {
+          "position": [
+            -3.74632,
+            -0.39725,
+            -3.44833
+          ],
+          "yaw": -135.0,
+          "pitch": 0.0
+        }
+      },
+      "colliders": [
+        {
+          "id": "Cube",
+          "sourceActor": "Cube",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            8.78,
+            -1.83,
+            -4.39
+          ],
+          "type": "box",
+          "size": [
+            60.0,
+            1.0,
+            60.0
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube2",
+          "sourceActor": "Cube2",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -4.97822,
+            -0.01,
+            0.15
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            6.0,
+            8.51
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube3",
+          "sourceActor": "Cube3",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            4.11467,
+            -0.01,
+            -1.18165
+          ],
+          "type": "box",
+          "size": [
+            0.92083,
+            6.0,
+            8.51
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube4",
+          "sourceActor": "Cube4",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            3.3987,
+            -0.01,
+            -3.93458
+          ],
+          "type": "box",
+          "size": [
+            12.30468,
+            6.0,
+            0.81518
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube5",
+          "sourceActor": "Cube5",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -3.4636,
+            -0.01,
+            -4.36903
+          ],
+          "type": "box",
+          "size": [
+            3.64402,
+            6.0,
+            0.81518
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube6",
+          "sourceActor": "Cube6",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            0.45995,
+            -0.01,
+            4.6258
+          ],
+          "type": "box",
+          "size": [
+            12.30468,
+            6.0,
+            0.81518
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube7",
+          "sourceActor": "Cube7",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            5.89345,
+            -0.01,
+            0.15
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            6.0,
+            8.51
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube8",
+          "sourceActor": "Cube8",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -4.69337,
+            -0.85551,
+            -0.35988
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            1.2397,
+            5.29394
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube9",
+          "sourceActor": "Cube9",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -3.3492,
+            -1.09783,
+            -0.83572
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            1.0,
+            1.77851
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube10",
+          "sourceActor": "Cube10",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -3.89608,
+            -0.41568,
+            0.20484
+          ],
+          "type": "box",
+          "size": [
+            0.13247,
+            1.95304,
+            3.17789
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube11",
+          "sourceActor": "Cube11",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -3.86701,
+            -1.04816,
+            1.88496
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "yaw": -45.0
+        },
+        {
+          "id": "Cube12",
+          "sourceActor": "Cube12",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -4.27426,
+            -0.55894,
+            3.17395
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            1.5554,
+            1.0
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube13",
+          "sourceActor": "Cube13",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -2.53682,
+            -0.53842,
+            4.0948
+          ],
+          "type": "box",
+          "size": [
+            2.94995,
+            1.60653,
+            0.46925
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube14",
+          "sourceActor": "Cube14",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -2.31445,
+            -1.4029,
+            2.58044
+          ],
+          "type": "box",
+          "size": [
+            1.43946,
+            1.0,
+            0.74911
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube15",
+          "sourceActor": "Cube15",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -1.62911,
+            -0.80213,
+            2.53399
+          ],
+          "type": "box",
+          "size": [
+            0.1415,
+            0.29831,
+            0.78193
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube16",
+          "sourceActor": "Cube16",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -3.07424,
+            -0.80213,
+            2.53399
+          ],
+          "type": "box",
+          "size": [
+            0.1415,
+            0.29831,
+            0.78193
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube17",
+          "sourceActor": "Cube17",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -2.34062,
+            -0.77453,
+            2.30059
+          ],
+          "type": "box",
+          "size": [
+            1.37945,
+            0.39803,
+            0.28469
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube18",
+          "sourceActor": "Cube18",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            1.0829,
+            -1.29271,
+            4.14661
+          ],
+          "type": "box",
+          "size": [
+            3.25037,
+            1.0,
+            1.0
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube19",
+          "sourceActor": "Cube19",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            1.32481,
+            -0.9323,
+            3.79302
+          ],
+          "type": "box",
+          "size": [
+            0.33877,
+            1.0,
+            0.33877
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube20",
+          "sourceActor": "Cube20",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.36361,
+            -0.73548,
+            0.04465
+          ],
+          "type": "box",
+          "size": [
+            0.48964,
+            1.2506,
+            0.77
+          ],
+          "yaw": -51.33852
+        },
+        {
+          "id": "Cube21",
+          "sourceActor": "Cube21",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            0.72624,
+            -1.11364,
+            -1.62274
+          ],
+          "type": "box",
+          "size": [
+            1.67581,
+            1.0,
+            0.70731
+          ],
+          "yaw": -59.04314
+        },
+        {
+          "id": "Cube22",
+          "sourceActor": "Cube22",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            3.78119,
+            -0.92783,
+            -2.1496
+          ],
+          "type": "box",
+          "size": [
+            0.87291,
+            1.0,
+            0.91884
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube23",
+          "sourceActor": "Cube23",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            3.31813,
+            -0.51808,
+            -0.14772
+          ],
+          "type": "box",
+          "size": [
+            0.88159,
+            1.78,
+            0.64445
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube24",
+          "sourceActor": "Cube24",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            3.51565,
+            -0.91438,
+            1.4929
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            1.0,
+            2.28701
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube25",
+          "sourceActor": "Cube25",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            3.54746,
+            -0.36631,
+            2.4991
+          ],
+          "type": "box",
+          "size": [
+            0.61798,
+            2.27615,
+            0.63831
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cylinder",
+          "sourceActor": "Cylinder",
+          "sourceMesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+          "center": [
+            -3.47051,
+            -0.51156,
+            0.57238
+          ],
+          "type": "cylinder",
+          "radius": 0.26084,
+          "height": 1.76948
+        },
+        {
+          "id": "Cylinder2",
+          "sourceActor": "Cylinder2",
+          "sourceMesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+          "center": [
+            -3.58059,
+            -0.51156,
+            2.25936
+          ],
+          "type": "cylinder",
+          "radius": 0.26084,
+          "height": 1.76948
+        },
+        {
+          "id": "Cylinder3",
+          "sourceActor": "Cylinder3",
+          "sourceMesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+          "center": [
+            -0.40508,
+            -0.51156,
+            3.22122
+          ],
+          "type": "cylinder",
+          "radius": 0.26084,
+          "height": 1.76948
+        },
+        {
+          "id": "Cylinder4",
+          "sourceActor": "Cylinder4",
+          "sourceMesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+          "center": [
+            -0.75831,
+            -0.51156,
+            3.55048
+          ],
+          "type": "cylinder",
+          "radius": 0.26084,
+          "height": 1.76948
+        },
+        {
+          "id": "Cylinder5",
+          "sourceActor": "Cylinder5",
+          "sourceMesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+          "center": [
+            0.10481,
+            -0.51156,
+            3.28085
+          ],
+          "type": "cylinder",
+          "radius": 0.26084,
+          "height": 1.76948
+        },
+        {
+          "id": "Cylinder6",
+          "sourceActor": "Cylinder6",
+          "sourceMesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+          "center": [
+            -0.59439,
+            -0.51156,
+            -2.20864
+          ],
+          "type": "cylinder",
+          "radius": 0.26084,
+          "height": 2.13967
+        },
+        {
+          "id": "Cylinder7",
+          "sourceActor": "Cylinder7",
+          "sourceMesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+          "center": [
+            0.45225,
+            -0.51156,
+            -0.19807
+          ],
+          "type": "cylinder",
+          "radius": 0.26084,
+          "height": 2.13967
+        },
+        {
+          "id": "Cylinder8",
+          "sourceActor": "Cylinder8",
+          "sourceMesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+          "center": [
+            -0.09276,
+            -0.75177,
+            -1.0795
+          ],
+          "type": "cylinder",
+          "radius": 0.26084,
+          "height": 1.51036
+        },
+        {
+          "id": "Cylinder9",
+          "sourceActor": "Cylinder9",
+          "sourceMesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+          "center": [
+            2.64631,
+            -0.51156,
+            0.04285
+          ],
+          "type": "cylinder",
+          "radius": 0.26084,
+          "height": 2.13967
+        },
+        {
+          "id": "Cylinder10",
+          "sourceActor": "Cylinder10",
+          "sourceMesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+          "center": [
+            2.64631,
+            -0.51156,
+            0.85391
+          ],
+          "type": "cylinder",
+          "radius": 0.26084,
+          "height": 2.13967
+        }
+      ],
+      "doors": [
+        {
+          "id": "to-public-area",
+          "sourceActor": "GKWStudio_Exit_HitBox / GKWStudio_Exit_Door",
+          "targetRoom": "public-area",
+          "spawn": "from-gkw-studio",
+          "center": [
+            -3.55482,
+            -0.37971,
+            -3.27621
+          ],
+          "promptCenter": [
+            -3.55482,
+            -0.02971,
+            -3.78065
+          ],
+          "size": [
+            1.68034,
+            2.33271,
+            1.03988
+          ],
+          "forward": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "promptRadius": 8.0,
+          "lookAngle": 45.0,
+          "label": "公共办公区"
+        }
+      ],
+      "splats": [
+        {
+          "sourceActor": "BP_Gaussian_Splating_GKWStudio_COS",
+          "class": "/Game/MLSLabsRenderer/GKWStudio_COS/BP_Gaussian_Splating_GKWStudio_COS.BP_Gaussian_Splating_GKWStudio_COS_C",
+          "ueTransform": {
+            "positionCm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": {
+              "pitch": 0.0,
+              "yaw": 0.0,
+              "roll": 0.0
+            },
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "position": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "bounds": {
+            "center": [
+              0.0,
+              0.0,
+              -0.0
+            ],
+            "size": [
+              2.0,
+              2.0,
+              2.0
+            ]
+          }
+        }
+      ]
+    },
+    "piao-office": {
+      "unrealMap": "/Game/RoomTour_PiaoOffice",
+      "spawn": {
+        "position": [
+          -1.12536,
+          -0.48,
+          -1.33016
+        ],
+        "yaw": -104.99999,
+        "pitch": 0.0
+      },
+      "spawns": {
+        "from-public-area": {
+          "position": [
+            0.40828,
+            -0.47733,
+            1.38154
+          ],
+          "yaw": 29.99987,
+          "pitch": 0.0
+        },
+        "from-gkw-lab": {
+          "position": [
+            -1.12536,
+            -0.48,
+            -1.33016
+          ],
+          "yaw": -104.99999,
+          "pitch": 0.0
+        }
+      },
+      "colliders": [
+        {
+          "id": "Cube",
+          "sourceActor": "Cube",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.10788,
+            -1.91,
+            0.30765
+          ],
+          "type": "box",
+          "size": [
+            10.0,
+            1.0,
+            10.0
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube2",
+          "sourceActor": "Cube2",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            0.49786,
+            -0.01,
+            -2.43498
+          ],
+          "type": "box",
+          "size": [
+            7.44584,
+            6.0,
+            0.71901
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube3",
+          "sourceActor": "Cube3",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            0.49786,
+            -0.01,
+            2.63342
+          ],
+          "type": "box",
+          "size": [
+            7.44584,
+            6.0,
+            0.71901
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube4",
+          "sourceActor": "Cube4",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            3.19426,
+            -0.01,
+            -0.02957
+          ],
+          "type": "box",
+          "size": [
+            1.63385,
+            6.0,
+            4.21981
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube5",
+          "sourceActor": "Cube5",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            2.13905,
+            -0.01,
+            2.79213
+          ],
+          "type": "box",
+          "size": [
+            2.55276,
+            6.0,
+            4.21981
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube6",
+          "sourceActor": "Cube6",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -1.99862,
+            -0.01,
+            1.64011
+          ],
+          "type": "box",
+          "size": [
+            1.63385,
+            6.0,
+            4.21981
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube7",
+          "sourceActor": "Cube7",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -2.86006,
+            -0.01,
+            -1.37448
+          ],
+          "type": "box",
+          "size": [
+            1.63385,
+            6.0,
+            4.21981
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube8",
+          "sourceActor": "Cube8",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.68758,
+            -0.63812,
+            2.21156
+          ],
+          "type": "box",
+          "size": [
+            2.64895,
+            1.49137,
+            0.30179
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube9",
+          "sourceActor": "Cube9",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -1.23339,
+            -0.63812,
+            1.42038
+          ],
+          "type": "box",
+          "size": [
+            0.47412,
+            1.49137,
+            1.42119
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube10",
+          "sourceActor": "Cube10",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            0.65784,
+            -1.14611,
+            -1.24325
+          ],
+          "type": "box",
+          "size": [
+            1.0,
+            1.43078,
+            2.32033
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube11",
+          "sourceActor": "Cube11",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            1.74079,
+            -1.14611,
+            -2.04358
+          ],
+          "type": "box",
+          "size": [
+            1.43091,
+            1.43078,
+            1.02563
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube12",
+          "sourceActor": "Cube12",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.08946,
+            -1.02782,
+            -2.04557
+          ],
+          "type": "box",
+          "size": [
+            0.79345,
+            1.03409,
+            1.0
+          ],
+          "yaw": -0.0
+        }
+      ],
+      "doors": [
+        {
+          "id": "to-gkw-lab",
+          "sourceActor": "GKWLab_HitBox / GKWLab_Door",
+          "targetRoom": "gkw-lab",
+          "spawn": "from-piao-office",
+          "center": [
+            -1.35728,
+            -0.26194,
+            -1.25248
+          ],
+          "promptCenter": [
+            -1.84803,
+            0.08806,
+            -1.26907
+          ],
+          "size": [
+            1.03988,
+            2.33271,
+            1.45331
+          ],
+          "forward": [
+            1.0,
+            0.0,
+            -0.0
+          ],
+          "promptRadius": 8.0,
+          "lookAngle": 45.0,
+          "label": "极客湾实验室"
+        },
+        {
+          "id": "to-public-area",
+          "sourceActor": "PiaoOffice_Exit_HitBox / PiaoOffice_Exit_Door",
+          "targetRoom": "public-area",
+          "spawn": "from-piao-office",
+          "center": [
+            0.29404,
+            -0.26194,
+            1.36083
+          ],
+          "promptCenter": [
+            0.78479,
+            0.08806,
+            1.37742
+          ],
+          "size": [
+            1.03988,
+            2.33271,
+            1.27008
+          ],
+          "forward": [
+            -1.0,
+            0.0,
+            -0.0
+          ],
+          "promptRadius": 8.0,
+          "lookAngle": 45.0,
+          "label": "公共办公区"
+        }
+      ],
+      "splats": [
+        {
+          "sourceActor": "BP_Gaussian_Splating_PiaoOffice_COS",
+          "class": "/Game/MLSLabsRenderer/PiaoOffice_COS/BP_Gaussian_Splating_PiaoOffice_COS.BP_Gaussian_Splating_PiaoOffice_COS_C",
+          "ueTransform": {
+            "positionCm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": {
+              "pitch": 0.0,
+              "yaw": 0.0,
+              "roll": 0.0
+            },
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "position": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "bounds": {
+            "center": [
+              0.0,
+              0.0,
+              -0.0
+            ],
+            "size": [
+              2.0,
+              2.0,
+              2.0
+            ]
+          }
+        }
+      ]
+    },
+    "server-room": {
+      "unrealMap": "/Game/RoomTour_ServerRoom",
+      "spawn": {
+        "position": [
+          -1.05868,
+          -0.56674,
+          0.50709
+        ],
+        "yaw": -60.00013,
+        "pitch": 0.0
+      },
+      "spawns": {
+        "from-public-area": {
+          "position": [
+            -1.05868,
+            -0.56674,
+            0.50709
+          ],
+          "yaw": -60.00013,
+          "pitch": 0.0
+        }
+      },
+      "colliders": [
+        {
+          "id": "Cube",
+          "sourceActor": "Cube",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.10788,
+            -1.99955,
+            0.30765
+          ],
+          "type": "box",
+          "size": [
+            10.0,
+            1.0,
+            10.0
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube2",
+          "sourceActor": "Cube2",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            0.09145,
+            -0.01,
+            1.39
+          ],
+          "type": "box",
+          "size": [
+            3.73749,
+            6.0,
+            0.71901
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube3",
+          "sourceActor": "Cube3",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            0.7755,
+            -0.64021,
+            -0.3011
+          ],
+          "type": "box",
+          "size": [
+            0.92892,
+            2.22893,
+            1.30864
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube4",
+          "sourceActor": "Cube4",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -1.45521,
+            -0.64021,
+            -0.71888
+          ],
+          "type": "box",
+          "size": [
+            0.92892,
+            2.22893,
+            1.30864
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube5",
+          "sourceActor": "Cube5",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            0.09145,
+            -0.01,
+            -1.18765
+          ],
+          "type": "box",
+          "size": [
+            3.73749,
+            6.0,
+            0.71901
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube6",
+          "sourceActor": "Cube6",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            2.00409,
+            -0.01,
+            -0.08313
+          ],
+          "type": "box",
+          "size": [
+            0.72354,
+            6.0,
+            2.60342
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube7",
+          "sourceActor": "Cube7",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -1.86608,
+            -0.01,
+            -0.08313
+          ],
+          "type": "box",
+          "size": [
+            0.72354,
+            6.0,
+            2.60342
+          ],
+          "yaw": -0.0
+        }
+      ],
+      "doors": [
+        {
+          "id": "to-public-area",
+          "sourceActor": "ServerRoom_Exit_HitBox / ServerRoom_Exit_Door",
+          "targetRoom": "public-area",
+          "spawn": "from-server-room",
+          "center": [
+            -0.92337,
+            -0.36332,
+            0.45496
+          ],
+          "promptCenter": [
+            -1.42782,
+            -0.01332,
+            0.47195
+          ],
+          "size": [
+            1.03988,
+            2.33271,
+            0.93954
+          ],
+          "forward": [
+            1.0,
+            0.0,
+            -0.0
+          ],
+          "promptRadius": 8.0,
+          "lookAngle": 45.0,
+          "label": "公共办公区"
+        }
+      ],
+      "splats": [
+        {
+          "sourceActor": "BP_Gaussian_Splating_ServerRoom_COS",
+          "class": "/Game/MLSLabsRenderer/ServerRoom_COS/BP_Gaussian_Splating_ServerRoom_COS.BP_Gaussian_Splating_ServerRoom_COS_C",
+          "ueTransform": {
+            "positionCm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": {
+              "pitch": 0.0,
+              "yaw": 0.0,
+              "roll": 0.0
+            },
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "position": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "bounds": {
+            "center": [
+              0.0,
+              0.0,
+              -0.0
+            ],
+            "size": [
+              2.0,
+              2.0,
+              2.0
+            ]
+          }
+        }
+      ]
+    },
+    "yunfei-office": {
+      "unrealMap": "/Game/RoomTour_YunfeiOffice",
+      "spawn": {
+        "position": [
+          1.78039,
+          -0.39708,
+          2.7126
+        ],
+        "yaw": 45.0,
+        "pitch": 0.0
+      },
+      "spawns": {
+        "from-public-area": {
+          "position": [
+            1.78039,
+            -0.39708,
+            2.7126
+          ],
+          "yaw": 45.0,
+          "pitch": 0.0
+        }
+      },
+      "colliders": [
+        {
+          "id": "Cube",
+          "sourceActor": "Cube",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.10788,
+            -1.84,
+            0.30765
+          ],
+          "type": "box",
+          "size": [
+            10.0,
+            1.0,
+            10.0
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube2",
+          "sourceActor": "Cube2",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            0.49786,
+            -0.01,
+            3.47729
+          ],
+          "type": "box",
+          "size": [
+            7.44584,
+            6.0,
+            0.71901
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube3",
+          "sourceActor": "Cube3",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            2.58558,
+            -0.01,
+            0.5669
+          ],
+          "type": "box",
+          "size": [
+            0.73818,
+            6.0,
+            5.89206
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube4",
+          "sourceActor": "Cube4",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -2.14154,
+            -0.01,
+            0.5669
+          ],
+          "type": "box",
+          "size": [
+            0.73818,
+            6.0,
+            5.89206
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube5",
+          "sourceActor": "Cube5",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            0.49786,
+            -0.01,
+            -2.37896
+          ],
+          "type": "box",
+          "size": [
+            7.44584,
+            6.0,
+            0.71901
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube6",
+          "sourceActor": "Cube6",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            0.03589,
+            -0.9909,
+            0.25121
+          ],
+          "type": "box",
+          "size": [
+            1.85835,
+            1.0,
+            0.86007
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube7",
+          "sourceActor": "Cube7",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -1.00776,
+            -1.10588,
+            -0.74119
+          ],
+          "type": "box",
+          "size": [
+            0.50175,
+            1.0,
+            1.09007
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cylinder",
+          "sourceActor": "Cylinder",
+          "sourceMesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+          "center": [
+            1.89704,
+            -0.60144,
+            1.72112
+          ],
+          "type": "cylinder",
+          "radius": 0.151,
+          "height": 1.79229
+        },
+        {
+          "id": "Cylinder2",
+          "sourceActor": "Cylinder2",
+          "sourceMesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+          "center": [
+            -1.48772,
+            -0.60144,
+            1.92438
+          ],
+          "type": "cylinder",
+          "radius": 0.151,
+          "height": 1.79229
+        },
+        {
+          "id": "Cylinder3",
+          "sourceActor": "Cylinder3",
+          "sourceMesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+          "center": [
+            -1.50541,
+            -0.60144,
+            -1.70613
+          ],
+          "type": "cylinder",
+          "radius": 0.151,
+          "height": 1.79229
+        },
+        {
+          "id": "Cylinder4",
+          "sourceActor": "Cylinder4",
+          "sourceMesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+          "center": [
+            1.8958,
+            -0.60144,
+            -1.70613
+          ],
+          "type": "cylinder",
+          "radius": 0.151,
+          "height": 1.79229
+        },
+        {
+          "id": "Cube8",
+          "sourceActor": "Cube8",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            2.04754,
+            -0.71807,
+            -1.1955
+          ],
+          "type": "box",
+          "size": [
+            0.5322,
+            1.31945,
+            0.58282
+          ],
+          "yaw": -0.0
+        }
+      ],
+      "doors": [
+        {
+          "id": "to-public-area",
+          "sourceActor": "YunfeiOffice_Exit_HitBox / YunfeiOffice_Exit_Door",
+          "targetRoom": "public-area",
+          "spawn": "from-yunfei-office",
+          "center": [
+            1.63439,
+            -0.20957,
+            2.48999
+          ],
+          "promptCenter": [
+            2.13884,
+            0.14043,
+            2.47301
+          ],
+          "size": [
+            1.03988,
+            2.33271,
+            0.93954
+          ],
+          "forward": [
+            -1.0,
+            0.0,
+            -0.0
+          ],
+          "promptRadius": 8.0,
+          "lookAngle": 45.0,
+          "label": "公共办公区"
+        }
+      ],
+      "splats": [
+        {
+          "sourceActor": "BP_Gaussian_Splating_YunfeiOffice_COS",
+          "class": "/Game/MLSLabsRenderer/YunfeiOffice_COS/BP_Gaussian_Splating_YunfeiOffice_COS.BP_Gaussian_Splating_YunfeiOffice_COS_C",
+          "ueTransform": {
+            "positionCm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": {
+              "pitch": 0.0,
+              "yaw": 0.0,
+              "roll": 0.0
+            },
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "position": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "bounds": {
+            "center": [
+              0.0,
+              0.0,
+              -0.0
+            ],
+            "size": [
+              2.0,
+              2.0,
+              2.0
+            ]
+          }
+        }
+      ]
+    },
+    "zhuwang-office": {
+      "unrealMap": "/Game/RoomTour_ZhuwangOffice",
+      "spawn": {
+        "position": [
+          1.23329,
+          0.03903,
+          -1.45656
+        ],
+        "yaw": 135.0,
+        "pitch": 0.0
+      },
+      "spawns": {
+        "from-public-area": {
+          "position": [
+            1.23329,
+            0.03903,
+            -1.45656
+          ],
+          "yaw": 135.0,
+          "pitch": 0.0
+        }
+      },
+      "colliders": [
+        {
+          "id": "Cube",
+          "sourceActor": "Cube",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.10788,
+            -1.41,
+            0.30765
+          ],
+          "type": "box",
+          "size": [
+            10.0,
+            1.0,
+            10.0
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube2",
+          "sourceActor": "Cube2",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.06759,
+            -0.01,
+            2.03956
+          ],
+          "type": "box",
+          "size": [
+            4.12778,
+            6.0,
+            0.71901
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube3",
+          "sourceActor": "Cube3",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.06759,
+            -0.01,
+            -2.26633
+          ],
+          "type": "box",
+          "size": [
+            4.12778,
+            6.0,
+            0.71901
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube4",
+          "sourceActor": "Cube4",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            2.02186,
+            -0.01,
+            -0.20242
+          ],
+          "type": "box",
+          "size": [
+            0.65452,
+            6.0,
+            4.29275
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube5",
+          "sourceActor": "Cube5",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -2.16975,
+            -0.01,
+            -0.20242
+          ],
+          "type": "box",
+          "size": [
+            0.65452,
+            6.0,
+            4.29275
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube6",
+          "sourceActor": "Cube6",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.82755,
+            -0.27458,
+            -1.78838
+          ],
+          "type": "box",
+          "size": [
+            2.28837,
+            1.0,
+            0.29679
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube7",
+          "sourceActor": "Cube7",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -1.75593,
+            -0.46845,
+            -1.0832
+          ],
+          "type": "box",
+          "size": [
+            0.84417,
+            1.12118,
+            1.23044
+          ],
+          "yaw": -0.0
+        },
+        {
+          "id": "Cube8",
+          "sourceActor": "Cube8",
+          "sourceMesh": "/Engine/BasicShapes/Cube.Cube",
+          "center": [
+            -0.92874,
+            -0.59247,
+            -0.09261
+          ],
+          "type": "box",
+          "size": [
+            1.83185,
+            1.07216,
+            0.71001
+          ],
+          "yaw": -0.0
+        }
+      ],
+      "doors": [
+        {
+          "id": "to-public-area",
+          "sourceActor": "ZhuwangOffice_Exit_HitBox / ZhuwangOffice_Exit_Door",
+          "targetRoom": "public-area",
+          "spawn": "from-zhuwang-office",
+          "center": [
+            1.11318,
+            0.22787,
+            -1.38426
+          ],
+          "promptCenter": [
+            1.61763,
+            0.57787,
+            -1.38426
+          ],
+          "size": [
+            1.03988,
+            2.33271,
+            0.93954
+          ],
+          "forward": [
+            -1.0,
+            0.0,
+            -0.0
+          ],
+          "promptRadius": 8.0,
+          "lookAngle": 45.0,
+          "label": "公共办公区"
+        }
+      ],
+      "splats": [
+        {
+          "sourceActor": "BP_Gaussian_Splating_ZhuwangOffice_COS",
+          "class": "/Game/MLSLabsRenderer/ZhuwangOffice_COS/BP_Gaussian_Splating_ZhuwangOffice_COS.BP_Gaussian_Splating_ZhuwangOffice_COS_C",
+          "ueTransform": {
+            "positionCm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": {
+              "pitch": 0.0,
+              "yaw": 0.0,
+              "roll": 0.0
+            },
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "position": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "bounds": {
+            "center": [
+              0.0,
+              0.0,
+              -0.0
+            ],
+            "size": [
+              2.0,
+              2.0,
+              2.0
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,902 @@
+{
+  "schemaVersion": 1,
+  "initialRoom": "public-area",
+  "unrealLayout": "/content/unreal-layout.json",
+  "legal": {
+    "assetRegister": "/content/asset-register.json",
+    "thirdPartyNotices": "/THIRD_PARTY_NOTICES.md",
+    "privacy": "No cookies, third-party analytics, or user telemetry are used in this prototype."
+  },
+  "tiers": {
+    "low": {
+      "label": "Low",
+      "maxPixelRatio": 1,
+      "lod": "low",
+      "splatBudget": 1250000,
+      "radialSorting": true,
+      "maxResidentRooms": 1
+    },
+    "medium": {
+      "label": "Medium",
+      "maxPixelRatio": 1.25,
+      "lod": "medium",
+      "splatBudget": 2500000,
+      "radialSorting": true,
+      "maxResidentRooms": 1
+    },
+    "high": {
+      "label": "High",
+      "maxPixelRatio": 1.75,
+      "lod": "high",
+      "splatBudget": 9000000,
+      "radialSorting": true,
+      "maxResidentRooms": 1
+    }
+  },
+  "rooms": [
+    {
+      "id": "public-area",
+      "title": "公共办公区",
+      "unrealMap": "/Game/RoomTour_PublicArea",
+      "sourcePly": "D:/Work/3D Stuff/Insta 360/Splats/COS/PlubicArea_COS_gs.ply",
+      "spawn": {
+        "position": [
+          0,
+          1.65,
+          4
+        ],
+        "yaw": 180
+      },
+      "spawns": {
+        "start": {
+          "position": [
+            0,
+            1.65,
+            4
+          ],
+          "yaw": 180
+        },
+        "from-biba-anechoic-chamber": {
+          "position": [
+            -4.4,
+            1.65,
+            -4.8
+          ],
+          "yaw": 0
+        },
+        "from-biba-office": {
+          "position": [
+            -1.4,
+            1.65,
+            -4.8
+          ],
+          "yaw": 0
+        },
+        "from-biba-studio": {
+          "position": [
+            1.4,
+            1.65,
+            -4.8
+          ],
+          "yaw": 0
+        },
+        "from-gkw-studio": {
+          "position": [
+            -4.4,
+            1.65,
+            4.8
+          ],
+          "yaw": 180
+        },
+        "from-piao-office": {
+          "position": [
+            -1.4,
+            1.65,
+            4.8
+          ],
+          "yaw": 180
+        },
+        "from-server-room": {
+          "position": [
+            1.4,
+            1.65,
+            4.8
+          ],
+          "yaw": 180
+        },
+        "from-yunfei-office": {
+          "position": [
+            4.4,
+            1.65,
+            4.8
+          ],
+          "yaw": 180
+        },
+        "from-zhuwang-office": {
+          "position": [
+            4.8,
+            1.65,
+            0
+          ],
+          "yaw": -90
+        }
+      },
+      "splat": {
+        "high": "/content/splats/public-area.high.sog",
+        "medium": "/content/splats/public-area.medium.sog",
+        "low": "/content/splats/public-area.low.sog"
+      },
+      "placeholder": {
+        "color": "#78d6c6"
+      },
+      "minigame": {
+        "type": "pig-king-chase",
+        "trigger": "fixed-point-repeat",
+        "triggerPosition": [
+          23,
+          0
+        ],
+        "triggerRadius": 1.1,
+        "enemySpawnDistance": 5.5,
+        "pickupCount": 9
+      },
+      "bounds": {
+        "min": [
+          -7,
+          0,
+          -7
+        ],
+        "max": [
+          7,
+          3,
+          7
+        ]
+      },
+      "colliders": [],
+      "doors": [
+        {
+          "id": "to-biba-anechoic",
+          "targetRoom": "biba-anechoic-chamber",
+          "spawn": "from-public-area",
+          "center": [
+            -4.4,
+            1.2,
+            -6.2
+          ],
+          "size": [
+            2.2,
+            2.4,
+            1.2
+          ],
+          "label": "笔吧消音室"
+        },
+        {
+          "id": "to-biba-office",
+          "targetRoom": "biba-office",
+          "spawn": "from-public-area",
+          "center": [
+            -1.4,
+            1.2,
+            -6.2
+          ],
+          "size": [
+            2.2,
+            2.4,
+            1.2
+          ],
+          "label": "笔吧办公室"
+        },
+        {
+          "id": "to-biba-studio",
+          "targetRoom": "biba-studio",
+          "spawn": "from-public-area",
+          "center": [
+            1.4,
+            1.2,
+            -6.2
+          ],
+          "size": [
+            2.2,
+            2.4,
+            1.2
+          ],
+          "label": "笔吧拍摄间"
+        },
+        {
+          "id": "to-gkw-studio",
+          "targetRoom": "gkw-studio",
+          "spawn": "from-public-area",
+          "center": [
+            -4.4,
+            1.2,
+            6.2
+          ],
+          "size": [
+            2.2,
+            2.4,
+            1.2
+          ],
+          "label": "极客湾拍摄间"
+        },
+        {
+          "id": "to-piao-office",
+          "targetRoom": "piao-office",
+          "spawn": "from-public-area",
+          "center": [
+            -1.4,
+            1.2,
+            6.2
+          ],
+          "size": [
+            2.2,
+            2.4,
+            1.2
+          ],
+          "label": "飘哥办公室"
+        },
+        {
+          "id": "to-server-room",
+          "targetRoom": "server-room",
+          "spawn": "from-public-area",
+          "center": [
+            1.4,
+            1.2,
+            6.2
+          ],
+          "size": [
+            2.2,
+            2.4,
+            1.2
+          ],
+          "label": "机房"
+        },
+        {
+          "id": "to-yunfei-office",
+          "targetRoom": "yunfei-office",
+          "spawn": "from-public-area",
+          "center": [
+            4.4,
+            1.2,
+            6.2
+          ],
+          "size": [
+            2.2,
+            2.4,
+            1.2
+          ],
+          "label": "云飞办公室"
+        },
+        {
+          "id": "to-zhuwang-office",
+          "targetRoom": "zhuwang-office",
+          "spawn": "from-public-area",
+          "center": [
+            6.2,
+            1.2,
+            0
+          ],
+          "size": [
+            1.2,
+            2.4,
+            2.2
+          ],
+          "label": "猪王办公室"
+        }
+      ]
+    },
+    {
+      "id": "biba-anechoic-chamber",
+      "title": "笔吧消音室",
+      "unrealMap": "/Game/RoomTour_BiBaAnechoicChamber",
+      "sourcePly": "D:/Work/3D Stuff/Insta 360/Splats/COS/BiBaAnechoicChamber_COS.ply",
+      "spawn": {
+        "position": [
+          0,
+          1.65,
+          -4
+        ],
+        "yaw": 0
+      },
+      "spawns": {
+        "from-public-area": {
+          "position": [
+            0,
+            1.65,
+            -4
+          ],
+          "yaw": 0
+        }
+      },
+      "splat": {
+        "high": "/content/splats/biba-anechoic-chamber.high.sog",
+        "medium": "/content/splats/biba-anechoic-chamber.medium.sog",
+        "low": "/content/splats/biba-anechoic-chamber.low.sog"
+      },
+      "placeholder": {
+        "color": "#f6a07a"
+      },
+      "bounds": {
+        "min": [
+          -6,
+          0,
+          -6
+        ],
+        "max": [
+          6,
+          3,
+          6
+        ]
+      },
+      "colliders": [],
+      "doors": [
+        {
+          "id": "to-public-area",
+          "targetRoom": "public-area",
+          "spawn": "from-biba-anechoic-chamber",
+          "center": [
+            0,
+            1.2,
+            -5.3
+          ],
+          "size": [
+            2.4,
+            2.4,
+            1.2
+          ],
+          "label": "公共办公区"
+        }
+      ]
+    },
+    {
+      "id": "biba-office",
+      "title": "笔吧办公室",
+      "unrealMap": "/Game/RoomTour_BiBaOffice",
+      "sourcePly": "D:/Work/3D Stuff/Insta 360/Splats/COS/BiBaOffice_COS.ply",
+      "spawn": {
+        "position": [
+          0,
+          1.65,
+          -4
+        ],
+        "yaw": 0
+      },
+      "spawns": {
+        "from-public-area": {
+          "position": [
+            0,
+            1.65,
+            -4
+          ],
+          "yaw": 0
+        }
+      },
+      "splat": {
+        "high": "/content/splats/biba-office.high.sog",
+        "medium": "/content/splats/biba-office.medium.sog",
+        "low": "/content/splats/biba-office.low.sog"
+      },
+      "placeholder": {
+        "color": "#d4c96f"
+      },
+      "bounds": {
+        "min": [
+          -6,
+          0,
+          -6
+        ],
+        "max": [
+          6,
+          3,
+          6
+        ]
+      },
+      "colliders": [],
+      "doors": [
+        {
+          "id": "to-public-area",
+          "targetRoom": "public-area",
+          "spawn": "from-biba-office",
+          "center": [
+            0,
+            1.2,
+            -5.3
+          ],
+          "size": [
+            2.4,
+            2.4,
+            1.2
+          ],
+          "label": "公共办公区"
+        }
+      ]
+    },
+    {
+      "id": "biba-studio",
+      "title": "笔吧拍摄间",
+      "unrealMap": "/Game/RoomTour_BiBaStudio",
+      "sourcePly": "D:/Work/3D Stuff/Insta 360/Splats/COS/BiBaStudio_COS.ply",
+      "spawn": {
+        "position": [
+          0,
+          1.65,
+          -4
+        ],
+        "yaw": 0
+      },
+      "spawns": {
+        "from-public-area": {
+          "position": [
+            0,
+            1.65,
+            -4
+          ],
+          "yaw": 0
+        }
+      },
+      "splat": {
+        "high": "/content/splats/biba-studio.high.sog",
+        "medium": "/content/splats/biba-studio.medium.sog",
+        "low": "/content/splats/biba-studio.low.sog"
+      },
+      "placeholder": {
+        "color": "#9eb7ff"
+      },
+      "bounds": {
+        "min": [
+          -7,
+          0,
+          -6
+        ],
+        "max": [
+          7,
+          3,
+          6
+        ]
+      },
+      "colliders": [],
+      "doors": [
+        {
+          "id": "to-public-area",
+          "targetRoom": "public-area",
+          "spawn": "from-biba-studio",
+          "center": [
+            0,
+            1.2,
+            -5.3
+          ],
+          "size": [
+            2.4,
+            2.4,
+            1.2
+          ],
+          "label": "公共办公区"
+        }
+      ]
+    },
+    {
+      "id": "gkw-lab",
+      "title": "极客湾实验室",
+      "unrealMap": "/Game/RoomTour_GKWLab",
+      "sourcePly": "D:/Work/3D Stuff/Insta 360/Splats/COS/GKWLab_COS.ply",
+      "spawn": {
+        "position": [
+          0,
+          1.65,
+          -4
+        ],
+        "yaw": 0
+      },
+      "spawns": {
+        "from-piao-office": {
+          "position": [
+            0,
+            1.65,
+            -4
+          ],
+          "yaw": 0
+        }
+      },
+      "splat": {
+        "high": "/content/splats/gkw-lab.high.sog",
+        "medium": "/content/splats/gkw-lab.medium.sog",
+        "low": "/content/splats/gkw-lab.low.sog"
+      },
+      "placeholder": {
+        "color": "#7fc782"
+      },
+      "bounds": {
+        "min": [
+          -6,
+          0,
+          -6
+        ],
+        "max": [
+          6,
+          3,
+          6
+        ]
+      },
+      "colliders": [],
+      "doors": [
+        {
+          "id": "to-piao-office",
+          "targetRoom": "piao-office",
+          "spawn": "from-gkw-lab",
+          "center": [
+            0,
+            1.2,
+            -5.3
+          ],
+          "size": [
+            2.4,
+            2.4,
+            1.2
+          ],
+          "label": "飘哥办公室"
+        }
+      ]
+    },
+    {
+      "id": "gkw-studio",
+      "title": "极客湾拍摄间",
+      "unrealMap": "/Game/RoomTour_GKWStudio",
+      "sourcePly": "D:/Work/3D Stuff/Insta 360/Splats/COS/GKWStudio_COS.ply",
+      "spawn": {
+        "position": [
+          0,
+          1.65,
+          -4
+        ],
+        "yaw": 0
+      },
+      "spawns": {
+        "from-public-area": {
+          "position": [
+            0,
+            1.65,
+            -4
+          ],
+          "yaw": 0
+        }
+      },
+      "splat": {
+        "high": "/content/splats/gkw-studio.high.sog",
+        "medium": "/content/splats/gkw-studio.medium.sog",
+        "low": "/content/splats/gkw-studio.low.sog"
+      },
+      "placeholder": {
+        "color": "#b991d9"
+      },
+      "bounds": {
+        "min": [
+          -8,
+          0,
+          -7
+        ],
+        "max": [
+          8,
+          3,
+          7
+        ]
+      },
+      "colliders": [],
+      "doors": [
+        {
+          "id": "to-public-area",
+          "targetRoom": "public-area",
+          "spawn": "from-gkw-studio",
+          "center": [
+            0,
+            1.2,
+            -6.3
+          ],
+          "size": [
+            2.4,
+            2.4,
+            1.2
+          ],
+          "label": "公共办公区"
+        }
+      ]
+    },
+    {
+      "id": "piao-office",
+      "title": "飘哥办公室",
+      "unrealMap": "/Game/RoomTour_PiaoOffice",
+      "sourcePly": "D:/Work/3D Stuff/Insta 360/Splats/COS/PiaoOffice_COS.ply",
+      "spawn": {
+        "position": [
+          0,
+          1.65,
+          -4
+        ],
+        "yaw": 0
+      },
+      "spawns": {
+        "from-public-area": {
+          "position": [
+            0,
+            1.65,
+            -4
+          ],
+          "yaw": 0
+        },
+        "from-gkw-lab": {
+          "position": [
+            1.4,
+            1.65,
+            -4
+          ],
+          "yaw": 0
+        }
+      },
+      "splat": {
+        "high": "/content/splats/piao-office.high.sog",
+        "medium": "/content/splats/piao-office.medium.sog",
+        "low": "/content/splats/piao-office.low.sog"
+      },
+      "placeholder": {
+        "color": "#a7d8df"
+      },
+      "bounds": {
+        "min": [
+          -6,
+          0,
+          -6
+        ],
+        "max": [
+          6,
+          3,
+          6
+        ]
+      },
+      "colliders": [],
+      "doors": [
+        {
+          "id": "to-public-area",
+          "targetRoom": "public-area",
+          "spawn": "from-piao-office",
+          "center": [
+            -1.4,
+            1.2,
+            -5.3
+          ],
+          "size": [
+            2.2,
+            2.4,
+            1.2
+          ],
+          "label": "公共办公区"
+        },
+        {
+          "id": "to-gkw-lab",
+          "targetRoom": "gkw-lab",
+          "spawn": "from-piao-office",
+          "center": [
+            1.4,
+            1.2,
+            -5.3
+          ],
+          "size": [
+            2.2,
+            2.4,
+            1.2
+          ],
+          "label": "极客湾实验室"
+        }
+      ]
+    },
+    {
+      "id": "server-room",
+      "title": "机房",
+      "unrealMap": "/Game/RoomTour_ServerRoom",
+      "sourcePly": "D:/Work/3D Stuff/Insta 360/Splats/COS/ServerRoom_COS.ply",
+      "spawn": {
+        "position": [
+          0,
+          1.65,
+          -4
+        ],
+        "yaw": 0
+      },
+      "spawns": {
+        "from-public-area": {
+          "position": [
+            0,
+            1.65,
+            -4
+          ],
+          "yaw": 0
+        }
+      },
+      "splat": {
+        "high": "/content/splats/server-room.high.sog",
+        "medium": "/content/splats/server-room.medium.sog",
+        "low": "/content/splats/server-room.low.sog"
+      },
+      "placeholder": {
+        "color": "#84a6a6"
+      },
+      "bounds": {
+        "min": [
+          -5,
+          0,
+          -5
+        ],
+        "max": [
+          5,
+          3,
+          5
+        ]
+      },
+      "colliders": [],
+      "doors": [
+        {
+          "id": "to-public-area",
+          "targetRoom": "public-area",
+          "spawn": "from-server-room",
+          "center": [
+            0,
+            1.2,
+            -4.4
+          ],
+          "size": [
+            2.4,
+            2.4,
+            1.2
+          ],
+          "label": "公共办公区"
+        }
+      ]
+    },
+    {
+      "id": "yunfei-office",
+      "title": "云飞办公室",
+      "unrealMap": "/Game/RoomTour_YunfeiOffice",
+      "sourcePly": "D:/Work/3D Stuff/Insta 360/Splats/COS/YunfeiOffice_COS.ply",
+      "spawn": {
+        "position": [
+          0,
+          1.65,
+          -4
+        ],
+        "yaw": 0
+      },
+      "spawns": {
+        "from-public-area": {
+          "position": [
+            0,
+            1.65,
+            -4
+          ],
+          "yaw": 0
+        }
+      },
+      "splat": {
+        "high": "/content/splats/yunfei-office.high.sog",
+        "medium": "/content/splats/yunfei-office.medium.sog",
+        "low": "/content/splats/yunfei-office.low.sog"
+      },
+      "placeholder": {
+        "color": "#e3a77d"
+      },
+      "bounds": {
+        "min": [
+          -6,
+          0,
+          -6
+        ],
+        "max": [
+          6,
+          3,
+          6
+        ]
+      },
+      "colliders": [],
+      "doors": [
+        {
+          "id": "to-public-area",
+          "targetRoom": "public-area",
+          "spawn": "from-yunfei-office",
+          "center": [
+            0,
+            1.2,
+            -5.3
+          ],
+          "size": [
+            2.4,
+            2.4,
+            1.2
+          ],
+          "label": "公共办公区"
+        }
+      ]
+    },
+    {
+      "id": "zhuwang-office",
+      "title": "猪王办公室",
+      "unrealMap": "/Game/RoomTour_ZhuwangOffice",
+      "sourcePly": "D:/Work/3D Stuff/Insta 360/Splats/COS/ZhuwangOffice_COS.ply",
+      "spawn": {
+        "position": [
+          0,
+          1.65,
+          -4
+        ],
+        "yaw": 0
+      },
+      "spawns": {
+        "from-public-area": {
+          "position": [
+            0,
+            1.65,
+            -4
+          ],
+          "yaw": 0
+        }
+      },
+      "splat": {
+        "high": "/content/splats/zhuwang-office.high.sog",
+        "medium": "/content/splats/zhuwang-office.medium.sog",
+        "low": "/content/splats/zhuwang-office.low.sog"
+      },
+      "placeholder": {
+        "color": "#d3e4a0"
+      },
+      "minigame": {
+        "type": "pig-shooter",
+        "trigger": "on-enter-once-per-session",
+        "spawnOrigin": [
+          -0.93,
+          0.28,
+          -0.1
+        ],
+        "flightBounds": {
+          "min": [
+            -1.85,
+            0.45,
+            -1.85
+          ],
+          "max": [
+            1.45,
+            1.75,
+            1.55
+          ]
+        },
+        "spawnCount": 10,
+        "targetLabel": "pig-head"
+      },
+      "bounds": {
+        "min": [
+          -6,
+          0,
+          -6
+        ],
+        "max": [
+          6,
+          3,
+          6
+        ]
+      },
+      "colliders": [],
+      "doors": [
+        {
+          "id": "to-public-area",
+          "targetRoom": "public-area",
+          "spawn": "from-zhuwang-office",
+          "center": [
+            0,
+            1.2,
+            -5.3
+          ],
+          "size": [
+            2.4,
+            2.4,
+            1.2
+          ],
+          "label": "公共办公区"
+        }
+      ]
+    }
+  ]
+}
